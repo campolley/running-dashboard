@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Pulse Commit" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>658833A7-4AF8-4CDC-85C3-4712271B3290-other</name>
+    <trkseg>
+      <trkpt lat="36.313084" lon="-86.3216251">
+        <ele>160.6158709</ele>
+        <time>2026-11-22T20:58:58Z</time>
+      </trkpt>
+      <trkpt lat="36.3130686" lon="-86.3216864">
+        <ele>160.7740057</ele>
+        <time>2026-11-22T21:05:25Z</time>
+      </trkpt>
+      <trkpt lat="36.3130463" lon="-86.3217755">
+        <ele>160.7740057</ele>
+        <time>2026-11-22T21:05:26Z</time>
+      </trkpt>
+      <trkpt lat="36.313029" lon="-86.3218316">
+        <ele>160.9321404</ele>
+        <time>2026-11-22T21:05:30Z</time>
+      </trkpt>
+      <trkpt lat="36.313003" lon="-86.3218962">
+        <ele>160.7899646</ele>
+        <time>2026-11-22T21:05:35Z</time>
+      </trkpt>
+      <trkpt lat="36.3129653" lon="-86.3219898">
+        <ele>160.7899646</ele>
+        <time>2026-11-22T21:05:36Z</time>
+      </trkpt>
+      <trkpt lat="36.3129653" lon="-86.3219898">
+        <ele>160.638523</ele>
+        <time>2026-11-22T21:05:37Z</time>
+      </trkpt>
+      <trkpt lat="36.3129653" lon="-86.3219898">
+        <ele>160.6137335</ele>
+        <time>2026-11-22T21:05:38Z</time>
+      </trkpt>
+      <trkpt lat="36.3128922" lon="-86.3221782">
+        <ele>160.59821</ele>
+        <time>2026-11-22T21:05:52Z</time>
+      </trkpt>
+      <trkpt lat="36.3130638" lon="-86.3216962">
+        <ele>160.59821</ele>
+        <time>2026-11-22T21:07:44Z</time>
+      </trkpt>
+      <trkpt lat="36.3130812" lon="-86.3216342">
+        <ele>160.59821</ele>
+        <time>2026-11-22T21:12:27Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,89 @@
+{
+  "app_version" : "1.0.2",
+  "date" : "2026-11-22",
+  "device" : "iPhone",
+  "generated_at" : "2026-12-19T02:27:47Z",
+  "latest_sample_at" : "2026-11-23T11:23:55Z",
+  "metrics" : {
+    "active_energy" : {
+      "total" : 1009,
+      "unit" : "kcal"
+    },
+    "distance_walking_running" : {
+      "total" : 3.19,
+      "unit" : "km"
+    },
+    "heart_rate" : {
+      "avg" : 97,
+      "max" : 162,
+      "unit" : "count/min"
+    },
+    "respiratory_rate" : {
+      "sample_count" : 1,
+      "sleep_avg" : 13.9,
+      "unit" : "breaths/min"
+    },
+    "sleep" : {
+      "duration_minutes" : 410,
+      "sleep_end" : "2026-11-22T10:05:30Z",
+      "sleep_start" : "2026-11-22T02:43:00Z",
+      "stage_awake" : 73,
+      "stage_core" : 230,
+      "stage_deep" : 81,
+      "stage_rem" : 110,
+      "unit" : "min"
+    },
+    "steps" : {
+      "total" : 8478,
+      "unit" : "count"
+    },
+    "workouts" : {
+      "count" : 3,
+      "unit" : "workouts"
+    }
+  },
+  "schema_version" : "1.0",
+  "state_of_mind" : [
+
+  ],
+  "timezone" : "America/New_York",
+  "unavailable_categories" : [
+    "activity_rings",
+    "nutrition"
+  ],
+  "workouts" : [
+    {
+      "active_energy_kcal" : 93,
+      "average_pace_seconds_per_km" : 1411.419351,
+      "distance_km" : 1.19,
+      "distance_meters" : 1190.2911769377708,
+      "duration_minutes" : 28,
+      "duration_seconds" : 1680,
+      "end_date" : "2026-11-22T16:39:00Z",
+      "has_route" : true,
+      "id" : "D142D4FB-17D9-476E-89CF-60D134AB69EC",
+      "start_date" : "2026-11-22T16:11:00Z",
+      "type" : "walking"
+    },
+    {
+      "active_energy_kcal" : 244,
+      "duration_minutes" : 42,
+      "duration_seconds" : 2520,
+      "end_date" : "2026-11-22T21:40:00Z",
+      "has_route" : true,
+      "id" : "658833A7-4AF8-4CDC-85C3-4712271B3290",
+      "start_date" : "2026-11-22T20:58:00Z",
+      "type" : "other"
+    },
+    {
+      "active_energy_kcal" : 262,
+      "duration_minutes" : 45,
+      "duration_seconds" : 2700,
+      "end_date" : "2026-11-22T22:42:00Z",
+      "has_route" : true,
+      "id" : "192661BF-EF28-40AE-A68F-9FF6C06CB424",
+      "start_date" : "2026-11-22T21:57:00Z",
+      "type" : "other"
+    }
+  ]
+}

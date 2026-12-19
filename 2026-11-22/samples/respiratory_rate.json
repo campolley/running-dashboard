@@ -1,0 +1,15 @@
+{
+  "category" : "respiratory_rate",
+  "samples" : [
+    {
+      "categoryId" : "respiratory_rate",
+      "endDate" : "2026-11-22T06:41:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-22T06:40:00Z",
+      "unit" : "count/min",
+      "value" : 13.875
+    }
+  ],
+  "schema_version" : "1.0"
+}
