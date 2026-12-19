@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Running Progress</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      --bg: #0d1117; --card: #161b22; --border: #262c36;
+      --text: #e6edf3; --muted: #8b949e; --accent: #fc4c02; --green: #3fb950;
+      --z1: #60a5fa; --z2: #34d399; --z3: #fbbf24; --z4: #fb923c; --z5: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 24px 16px 64px; }
+    .container { max-width: 1040px; margin: 0 auto; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+    h1 { margin: 0; font-size: 1.6rem; }
+    #status { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .tabs { display: flex; gap: 8px; background: var(--card); padding: 4px; border-radius: 10px; border: 1px solid var(--border); }
+    .tab { background: transparent; color: var(--muted); border: none; padding: 8px 16px; border-radius: 7px; cursor: pointer; font-weight: 600; }
+    .tab.active { background: var(--accent); color: #fff; }
+    .view { display: none; }
+    .view.active { display: block; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .kpi-label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-val { font-size: 1.7rem; font-weight: 700; margin-top: 6px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 18px; margin-bottom: 18px; }
+    .card h2 { margin: 0 0 12px; font-size: 1.05rem; }
+    .sub { color: var(--muted); font-size: 0.82rem; margin: -6px 0 14px; }
+    .feed { display: flex; flex-direction: column; gap: 14px; }
+    .run-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; cursor: pointer; transition: border-color 0.15s; }
+    .run-card:hover { border-color: var(--accent); }
+    .run-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
+    .run-title { font-weight: 700; font-size: 1.1rem; }
+    .run-date { color: var(--muted); font-size: 0.85rem; }
+    .run-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin-bottom: 12px; }
+    .stat-label { color: var(--muted); font-size: 0.75rem; }
+    .stat-val { font-size: 1.05rem; font-weight: 600; }
+    .zone-bar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; background: #22272e; }
+    .zone-legend { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; font-size: 0.75rem; color: var(--muted); }
+    .hr-detail { margin-top: 14px; display: none; height: 180px; }
+    .run-card.open .hr-detail { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Running Progress</h1>
+        <div id="status">Loading running data...</div>
+      </div>
+      <div class="tabs">
+        <button class="tab active" onclick="switchTab('overview', this)">Overview</button>
+        <button class="tab" onclick="switchTab('feed', this)">Activities</button>
+      </div>
+    </header>
+
+    <div id="overview" class="view active">
+      <div class="kpis">
+        <div class="card"><div class="kpi-label">This Week</div><div class="kpi-val" id="kpi-week-mi">--</div></div>
+        <div class="card"><div class="kpi-label">Total Logged</div><div class="kpi-val" id="kpi-total-mi">--</div></div>
+        <div class="card"><div class="kpi-label">Latest Efficiency</div><div class="kpi-val" id="kpi-ef">--</div></div>
+        <div class="card"><div class="kpi-label">Avg Run HR</div><div class="kpi-val" id="kpi-hr">--</div></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2>Weekly Mileage</h2>
+          <p class="sub">Total miles per week (Mon–Sun)</p>
+          <canvas id="weeklyMileageChart"></canvas>
+        </div>
+        <div class="card">
+          <h2>Weekly Time in Cardio Zones</h2>
+          <p class="sub">Minutes spent in HR Zones 1–5 per week</p>
+          <canvas id="weeklyZonesChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Aerobic Efficiency & Cardio Fitness Trend</h2>
+        <p class="sub">Efficiency Factor = (meters/min ÷ avg HR) × 100 · Higher = faster pace per heartbeat</p>
+        <canvas id="efficiencyChart" height="100"></canvas>
+      </div>
+    </div>
+
+    <div id="feed" class="view">
+      <div class="feed" id="activityFeed"></div>
+    </div>
+  </div>
+
+  <script>
+    function switchTab(id, btn) {
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    function formatPace(minPerMile) {
+      if (!minPerMile) return '--';
+      const mins = Math.floor(minPerMile);
+      const secs = Math.round((minPerMile - mins) * 60);
+      return `${mins}:${secs.toString().padStart(2, '0')} /mi`;
+    }
+
+    function getWeekStart(dateStr) {
+      const d = new Date(dateStr + 'T12:00:00');
+      const day = d.getDay();
+      const diff = d.getDate() - day + (day === 0 ? -6 : 1);
+      const mon = new Date(d.setDate(diff));
+      return mon.toISOString().slice(0, 10);
+    }
+
+    fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' })
+      .then(r => r.json())
+      .then(data => {
+        const runs = data.runs || [];
+        document.getElementById('status').textContent =
+          `${runs.length} runs synced · Last updated ${new Date(data.updated_at).toLocaleString()}`;
+
+        if (!runs.length) return;
+
+        const weeks = {};
+        runs.forEach(r => {
+          const wk = getWeekStart(r.day);
+          if (!weeks[wk]) weeks[wk] = { miles: 0, z1: 0, z2: 0, z3: 0, z4: 0, z5: 0 };
+          weeks[wk].miles += r.miles || 0;
+          ['z1','z2','z3','z4','z5'].forEach(z => weeks[wk][z] += (r.zones?.[z] || 0));
+        });
+
+        const weekKeys = Object.keys(weeks).sort();
+        const latestWk = weekKeys[weekKeys.length - 1];
+        const totalMiles = runs.reduce((a, r) => a + (r.miles || 0), 0);
+        const hrRuns = runs.filter(r => r.avg_hr);
+        const efRuns = runs.filter(r => r.efficiency);
+
+        document.getElementById('kpi-week-mi').textContent = `${weeks[latestWk].miles.toFixed(1)} mi`;
+        document.getElementById('kpi-total-mi').textContent = `${totalMiles.toFixed(1)} mi`;
+        document.getElementById('kpi-ef').textContent = efRuns.length ? efRuns[efRuns.length - 1].efficiency : '--';
+        document.getElementById('kpi-hr').textContent = hrRuns.length
+          ? `${Math.round(hrRuns.reduce((a, r) => a + r.avg_hr, 0) / hrRuns.length)} bpm` : '--';
+
+        const gridColor = '#262c36';
+        const tickColor = '#8b949e';
+
+        new Chart(document.getElementById('weeklyMileageChart'), {
+          type: 'bar',
+          data: {
+            labels: weekKeys,
+            datasets: [{ label: 'Miles', data: weekKeys.map(k => +weeks[k].miles.toFixed(2)), backgroundColor: '#fc4c02', borderRadius: 6 }]
+          },
+          options: { scales: { x: { ticks: { color: tickColor }, grid: { display: false } }, y: { ticks: { color: tickColor }, grid: { color: gridColor } } }, plugins: { legend: { display: false } } }
+        });
+
+        new Chart(document.getElementById('weeklyZonesChart'), {
+          type: 'bar',
+          data: {
+            labels: weekKeys,
+            datasets: [
+              { label: 'Zone 1', data: weekKeys.map(k => +weeks[k].z1.toFixed(1)), backgroundColor: '#60a5fa' },
+              { label: 'Zone 2', data: weekKeys.map(k => +weeks[k].z2.toFixed(1)), backgroundColor: '#34d399' },
+              { label: 'Zone 3', data: weekKeys.map(k => +weeks[k].z3.toFixed(1)), backgroundColor: '#fbbf24' },
+              { label: 'Zone 4', data: weekKeys.map(k => +weeks[k].z4.toFixed(1)), backgroundColor: '#fb923c' },
+              { label: 'Zone 5', data: weekKeys.map(k => +weeks[k].z5.toFixed(1)), backgroundColor: '#f87171' }
+            ]
+          },
+          options: {
+            scales: {
+              x: { stacked: true, ticks: { color: tickColor }, grid: { display: false } },
+              y: { stacked: true, ticks: { color: tickColor }, grid: { color: gridColor }, title: { display: true, text: 'Minutes', color: tickColor } }
+            },
+            plugins: { legend: { labels: { color: tickColor } } }
+          }
+        });
+
+        const efVals = efRuns.map(r => r.efficiency);
+        const rolling = efVals.map((_, i) => {
+          const slice = efVals.slice(Math.max(0, i - 4), i + 1);
+          return +(slice.reduce((a, b) => a + b, 0) / slice.length).toFixed(1);
+        });
+
+        new Chart(document.getElementById('efficiencyChart'), {
+          type: 'line',
+          data: {
+            labels: efRuns.map(r => r.day),
+            datasets: [
+              { label: 'Run Efficiency', data: efVals, borderColor: 'rgba(63,185,80,0.45)', backgroundColor: '#3fb950', pointRadius: 4, tension: 0.15 },
+              { label: '5-Run Cardio Trend', data: rolling, borderColor: '#fc4c02', borderWidth: 3, pointRadius: 0, tension: 0.3 }
+            ]
+          },
+          options: {
+            scales: { x: { ticks: { color: tickColor }, grid: { display: false } }, y: { ticks: { color: tickColor }, grid: { color: gridColor } } },
+            plugins: { legend: { labels: { color: tickColor } } }
+          }
+        });
+
+        const feedEl = document.getElementById('activityFeed');
+        [...runs].reverse().forEach((run, idx) => {
+          const z = run.zones || {};
+          const zTotal = (z.z1||0)+(z.z2||0)+(z.z3||0)+(z.z4||0)+(z.z5||0) || 1;
+          const card = document.createElement('div');
+          card.className = 'run-card';
+          card.innerHTML = `
+            <div class="run-top">
+              <div class="run-title">${run.label}</div>
+              <div class="run-date">${new Date(run.start_datetime).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}</div>
+            </div>
+            <div class="run-stats">
+              <div><div class="stat-label">Distance</div><div class="stat-val">${run.miles.toFixed(2)} mi</div></div>
+              <div><div class="stat-label">Pace</div><div class="stat-val">${formatPace(run.pace_min_per_mile)}</div></div>
+              <div><div class="stat-label">Time</div><div class="stat-val">${run.duration_min} min</div></div>
+              <div><div class="stat-label">Avg HR</div><div class="stat-val">${run.avg_hr ? run.avg_hr + ' bpm' : '--'}</div></div>
+              <div><div class="stat-label">Efficiency</div><div class="stat-val" style="color:#3fb950">${run.efficiency ?? '--'}</div></div>
+            </div>
+            <div class="zone-bar">
+              <div style="width:${(z.z1||0)/zTotal*100}%;background:var(--z1)"></div>
+              <div style="width:${(z.z2||0)/zTotal*100}%;background:var(--z2)"></div>
+              <div style="width:${(z.z3||0)/zTotal*100}%;background:var(--z3)"></div>
+              <div style="width:${(z.z4||0)/zTotal*100}%;background:var(--z4)"></div>
+              <div style="width:${(z.z5||0)/zTotal*100}%;background:var(--z5)"></div>
+            </div>
+            <div class="zone-legend">
+              <span>Z1: ${z.z1||0}m</span><span>Z2: ${z.z2||0}m</span><span>Z3: ${z.z3||0}m</span><span>Z4: ${z.z4||0}m</span><span>Z5: ${z.z5||0}m</span>
+            </div>
+            <div class="hr-detail"><canvas id="hr-chart-${idx}"></canvas></div>
+          `;
+
+          let chartRendered = false;
+          card.addEventListener('click', () => {
+            card.classList.toggle('open');
+            if (!chartRendered && run.hr_series?.length) {
+              chartRendered = true;
+              new Chart(document.getElementById(`hr-chart-${idx}`), {
+                type: 'line',
+                data: {
+                  labels: run.hr_series.map(p => new Date(p.t).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })),
+                  datasets: [{ label: 'Heart Rate (bpm)', data: run.hr_series.map(p => p.bpm), borderColor: '#f87171', backgroundColor: 'rgba(248,113,113,0.12)', fill: true, tension: 0.25 }]
+                },
+                options: { maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: tickColor } }, y: { ticks: { color: tickColor }, grid: { color: gridColor } } } }
+              });
+            }
+          });
+          feedEl.appendChild(card);
+        });
+      })
+      .catch(() => {
+        document.getElementById('status').textContent = 'Waiting for data.json — check the Actions tab!';
+      });
+  </script>
+</body>
+</html>
