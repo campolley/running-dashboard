@@ -1,0 +1,3408 @@
+{
+  "category" : "active_energy",
+  "samples" : [
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T11:54:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T11:54:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T11:56:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T11:56:00Z",
+      "unit" : "kcal",
+      "value" : 2.468
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T11:57:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T11:57:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T11:58:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T11:58:00Z",
+      "unit" : "kcal",
+      "value" : 7.636
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T11:59:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T11:59:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:00:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:00:00Z",
+      "unit" : "kcal",
+      "value" : 1.851
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:13:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:13:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:18:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:19:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:24:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:24:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:25:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:25:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:26:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:26:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:27:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:27:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:31:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:31:00Z",
+      "unit" : "kcal",
+      "value" : 3.471
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:32:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:32:00Z",
+      "unit" : "kcal",
+      "value" : 1.234
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:33:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:33:00Z",
+      "unit" : "kcal",
+      "value" : 0.617
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:34:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:34:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:35:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:35:00Z",
+      "unit" : "kcal",
+      "value" : 1.234
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:43:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:43:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:47:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:47:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:51:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:51:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:55:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:55:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:56:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:56:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:57:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:57:00Z",
+      "unit" : "kcal",
+      "value" : 2.468
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:58:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:58:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T12:59:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T12:59:00Z",
+      "unit" : "kcal",
+      "value" : 1.62
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:01:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:01:00Z",
+      "unit" : "kcal",
+      "value" : 1.003
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:02:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:02:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:03:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:03:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:04:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:04:00Z",
+      "unit" : "kcal",
+      "value" : 0.733
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:05:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:05:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:06:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:06:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:07:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:07:00Z",
+      "unit" : "kcal",
+      "value" : 1.851
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:08:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:08:00Z",
+      "unit" : "kcal",
+      "value" : 0.733
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:10:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:10:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:13:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:13:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:18:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:19:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:20:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:20:00Z",
+      "unit" : "kcal",
+      "value" : 3.316
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:42:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:42:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:43:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:43:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T13:44:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T13:44:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:04:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:04:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:05:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:05:00Z",
+      "unit" : "kcal",
+      "value" : 2.082
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:06:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:06:00Z",
+      "unit" : "kcal",
+      "value" : 2.584
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:07:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:07:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:08:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:08:00Z",
+      "unit" : "kcal",
+      "value" : 2.082
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:09:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:09:00Z",
+      "unit" : "kcal",
+      "value" : 2.584
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:10:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:10:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:11:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:11:00Z",
+      "unit" : "kcal",
+      "value" : 1.234
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:12:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:12:00Z",
+      "unit" : "kcal",
+      "value" : 1.003
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:18:00Z",
+      "unit" : "kcal",
+      "value" : 1.465
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:19:00Z",
+      "unit" : "kcal",
+      "value" : 1.234
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:20:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:20:00Z",
+      "unit" : "kcal",
+      "value" : 1.465
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:21:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:21:00Z",
+      "unit" : "kcal",
+      "value" : 1.62
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:22:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:22:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:23:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:23:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:24:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:24:00Z",
+      "unit" : "kcal",
+      "value" : 2.237
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:25:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:25:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:26:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:26:00Z",
+      "unit" : "kcal",
+      "value" : 0.733
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:27:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:27:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:28:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:28:00Z",
+      "unit" : "kcal",
+      "value" : 3.085
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:29:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:29:00Z",
+      "unit" : "kcal",
+      "value" : 2.237
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:30:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:30:00Z",
+      "unit" : "kcal",
+      "value" : 3.933
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:31:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:31:00Z",
+      "unit" : "kcal",
+      "value" : 3.471
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:32:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:32:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:33:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:33:00Z",
+      "unit" : "kcal",
+      "value" : 1.35
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:34:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:34:00Z",
+      "unit" : "kcal",
+      "value" : 3.085
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:35:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:35:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:36:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:36:00Z",
+      "unit" : "kcal",
+      "value" : 1.35
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:37:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:37:00Z",
+      "unit" : "kcal",
+      "value" : 2.584
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:38:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:38:00Z",
+      "unit" : "kcal",
+      "value" : 1.851
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:39:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:39:00Z",
+      "unit" : "kcal",
+      "value" : 1.62
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:40:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:40:00Z",
+      "unit" : "kcal",
+      "value" : 1.35
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:41:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:41:00Z",
+      "unit" : "kcal",
+      "value" : 1.735
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:42:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:42:00Z",
+      "unit" : "kcal",
+      "value" : 12.456
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:43:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:43:00Z",
+      "unit" : "kcal",
+      "value" : 13.96
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:44:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:44:00Z",
+      "unit" : "kcal",
+      "value" : 13.189
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:45:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:45:00Z",
+      "unit" : "kcal",
+      "value" : 12.456
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:46:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:46:00Z",
+      "unit" : "kcal",
+      "value" : 13.189
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:47:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:47:00Z",
+      "unit" : "kcal",
+      "value" : 12.456
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:48:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:48:00Z",
+      "unit" : "kcal",
+      "value" : 13.96
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:49:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:49:00Z",
+      "unit" : "kcal",
+      "value" : 12.456
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:50:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:50:00Z",
+      "unit" : "kcal",
+      "value" : 12.456
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:51:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:51:00Z",
+      "unit" : "kcal",
+      "value" : 2.237
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:52:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:52:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:53:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:53:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:54:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:54:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:55:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:55:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:56:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:56:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:57:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:57:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:58:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:58:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T14:59:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T14:59:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:00:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:00:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:01:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:01:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:02:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:02:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:03:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:03:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:04:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:04:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:05:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:05:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:06:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:06:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:07:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:07:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:08:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:08:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:09:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:09:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:10:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:10:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:11:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:11:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:12:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:12:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:13:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:13:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:14:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:14:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:15:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:15:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:16:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:16:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:17:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:17:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:18:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:19:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:20:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:20:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:21:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:21:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:22:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:22:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:23:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:23:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:24:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:24:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:25:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:25:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:26:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:26:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:27:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:27:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:28:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:28:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:29:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:29:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:30:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:30:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:31:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:31:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:32:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:32:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:33:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:33:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:34:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:34:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:35:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:35:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:36:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:36:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:37:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:37:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:38:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:38:00Z",
+      "unit" : "kcal",
+      "value" : 6.556
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:39:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:39:00Z",
+      "unit" : "kcal",
+      "value" : 13.574
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:40:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:40:00Z",
+      "unit" : "kcal",
+      "value" : 14.461
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:41:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:41:00Z",
+      "unit" : "kcal",
+      "value" : 13.96
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:42:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:42:00Z",
+      "unit" : "kcal",
+      "value" : 13.574
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:43:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:43:00Z",
+      "unit" : "kcal",
+      "value" : 13.574
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:44:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:44:00Z",
+      "unit" : "kcal",
+      "value" : 13.574
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:45:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:45:00Z",
+      "unit" : "kcal",
+      "value" : 13.574
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:46:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:46:00Z",
+      "unit" : "kcal",
+      "value" : 13.574
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:47:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:47:00Z",
+      "unit" : "kcal",
+      "value" : 13.574
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:48:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:48:00Z",
+      "unit" : "kcal",
+      "value" : 2.584
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:49:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:49:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:50:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:50:00Z",
+      "unit" : "kcal",
+      "value" : 1.118
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:51:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:51:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:52:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:52:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:53:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:53:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:54:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:54:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:55:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:55:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T15:56:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T15:56:00Z",
+      "unit" : "kcal",
+      "value" : 1.118
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:20:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:20:00Z",
+      "unit" : "kcal",
+      "value" : 1.62
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:21:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:21:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:22:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:22:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:24:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:24:00Z",
+      "unit" : "kcal",
+      "value" : 1.003
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:25:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:25:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:29:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:29:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:30:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:30:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:31:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:31:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:32:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:32:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:33:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:33:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:35:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:35:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:36:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:36:00Z",
+      "unit" : "kcal",
+      "value" : 1.35
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:37:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:37:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:38:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:38:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:39:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:39:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:40:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:40:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:41:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:41:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:42:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:42:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:43:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:43:00Z",
+      "unit" : "kcal",
+      "value" : 0.733
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:44:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:44:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:45:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:45:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:47:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:47:00Z",
+      "unit" : "kcal",
+      "value" : 1.234
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:48:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:48:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:49:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:49:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:51:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:51:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T16:57:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T16:57:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:03:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:03:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:05:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:05:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:06:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:06:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:07:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:07:00Z",
+      "unit" : "kcal",
+      "value" : 1.003
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:08:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:08:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:10:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:10:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:12:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:12:00Z",
+      "unit" : "kcal",
+      "value" : 0.617
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:13:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:13:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:14:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:14:00Z",
+      "unit" : "kcal",
+      "value" : 1.118
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:17:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:17:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:18:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:19:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:20:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:20:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:24:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:24:00Z",
+      "unit" : "kcal",
+      "value" : 1.003
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:25:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:25:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:27:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:27:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:28:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:28:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:30:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:30:00Z",
+      "unit" : "kcal",
+      "value" : 0.733
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:32:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:32:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:33:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:33:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:34:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:34:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:36:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:36:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:37:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:37:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T17:38:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T17:38:00Z",
+      "unit" : "kcal",
+      "value" : 1.735
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:17:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:17:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:18:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:19:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:21:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:21:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:22:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:22:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:23:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:23:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:24:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:24:00Z",
+      "unit" : "kcal",
+      "value" : 0.733
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:25:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:25:00Z",
+      "unit" : "kcal",
+      "value" : 0.617
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:28:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:28:00Z",
+      "unit" : "kcal",
+      "value" : 2.584
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:29:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:29:00Z",
+      "unit" : "kcal",
+      "value" : 3.085
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:30:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:30:00Z",
+      "unit" : "kcal",
+      "value" : 2.082
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:31:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:31:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:34:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:34:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:36:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:36:00Z",
+      "unit" : "kcal",
+      "value" : 1.35
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:37:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:37:00Z",
+      "unit" : "kcal",
+      "value" : 1.735
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:38:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:38:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:39:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:39:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:41:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:41:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:42:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:42:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:45:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:45:00Z",
+      "unit" : "kcal",
+      "value" : 1.118
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:47:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:47:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:48:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:48:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:49:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:49:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:53:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:53:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T18:55:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T18:55:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:04:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:04:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:12:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:12:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:13:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:13:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:14:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:14:00Z",
+      "unit" : "kcal",
+      "value" : 1.234
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:15:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:15:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:16:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:16:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:17:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:17:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:18:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:19:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:20:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:20:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:21:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:21:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:22:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:22:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:23:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:23:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:24:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:24:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:25:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:25:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:26:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:26:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:27:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:27:00Z",
+      "unit" : "kcal",
+      "value" : 1.118
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:42:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:42:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:43:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:43:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:44:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:44:00Z",
+      "unit" : "kcal",
+      "value" : 1.003
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:45:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:45:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:46:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:46:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:47:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:47:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:48:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:48:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:49:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:49:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:50:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:50:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:51:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:51:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:52:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:52:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:53:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:53:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:54:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:54:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:55:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:55:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:56:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:56:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:57:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:57:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:58:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:58:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T19:59:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T19:59:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:00:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:00:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:01:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:01:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:02:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:02:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:08:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:08:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:14:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:14:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:15:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:15:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:21:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:21:00Z",
+      "unit" : "kcal",
+      "value" : 1.118
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:22:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:22:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:23:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:23:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:33:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:33:00Z",
+      "unit" : "kcal",
+      "value" : 1.118
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:36:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:36:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:40:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:40:00Z",
+      "unit" : "kcal",
+      "value" : 2.082
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:41:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:41:00Z",
+      "unit" : "kcal",
+      "value" : 1.35
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T20:42:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T20:42:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:27:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:27:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:28:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:28:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:29:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:29:00Z",
+      "unit" : "kcal",
+      "value" : 1.35
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:30:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:30:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:31:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:31:00Z",
+      "unit" : "kcal",
+      "value" : 1.35
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:32:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:32:00Z",
+      "unit" : "kcal",
+      "value" : 2.082
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:35:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:35:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:37:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:37:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:38:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:38:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:39:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:39:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:40:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:40:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:41:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:41:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:42:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:42:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:44:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:44:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:49:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:49:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:51:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:51:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:54:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:54:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:58:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:58:00Z",
+      "unit" : "kcal",
+      "value" : 0.617
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T21:59:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T21:59:00Z",
+      "unit" : "kcal",
+      "value" : 2.969
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:00:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:00:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:01:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:01:00Z",
+      "unit" : "kcal",
+      "value" : 1.465
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:02:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:02:00Z",
+      "unit" : "kcal",
+      "value" : 5.553
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:03:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:03:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:04:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:04:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:07:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:07:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:10:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:10:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:13:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:13:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:15:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:15:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:17:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:17:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:23:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:23:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:24:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:24:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:36:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:36:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:37:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:37:00Z",
+      "unit" : "kcal",
+      "value" : 1.003
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:38:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:38:00Z",
+      "unit" : "kcal",
+      "value" : 1.003
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:39:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:39:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:40:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:40:00Z",
+      "unit" : "kcal",
+      "value" : 1.735
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T22:50:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T22:50:00Z",
+      "unit" : "kcal",
+      "value" : 3.702
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:08:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:08:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:09:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:09:00Z",
+      "unit" : "kcal",
+      "value" : 1.62
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:10:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:10:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:16:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:16:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:17:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:17:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:18:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:19:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:20:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:20:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:21:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:21:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:22:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:22:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:23:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:23:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:47:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:47:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:50:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:50:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:51:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:51:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:52:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:52:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-28T23:59:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-28T23:59:00Z",
+      "unit" : "kcal",
+      "value" : 2.082
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:00:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:00:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:16:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:16:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:18:00Z",
+      "unit" : "kcal",
+      "value" : 0.617
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:19:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:20:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:20:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:21:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:21:00Z",
+      "unit" : "kcal",
+      "value" : 1.234
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:22:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:22:00Z",
+      "unit" : "kcal",
+      "value" : 0.617
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:23:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:23:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:24:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:24:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:25:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:25:00Z",
+      "unit" : "kcal",
+      "value" : 0.617
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:26:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:26:00Z",
+      "unit" : "kcal",
+      "value" : 1.003
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:27:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:27:00Z",
+      "unit" : "kcal",
+      "value" : 1.003
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:28:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:28:00Z",
+      "unit" : "kcal",
+      "value" : 1.234
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:29:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:29:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:30:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:30:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:31:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:31:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:32:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:32:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:33:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:33:00Z",
+      "unit" : "kcal",
+      "value" : 2.237
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:34:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:34:00Z",
+      "unit" : "kcal",
+      "value" : 0.733
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:35:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:35:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T00:59:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T00:59:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:00:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:00:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:01:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:01:00Z",
+      "unit" : "kcal",
+      "value" : 0.733
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:02:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:02:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:04:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:04:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:06:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:06:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:09:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:09:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:13:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:13:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:15:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:15:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:16:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:16:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:17:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:17:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:18:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:19:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:21:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:21:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:22:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:22:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:23:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:23:00Z",
+      "unit" : "kcal",
+      "value" : 0.848
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:24:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:24:00Z",
+      "unit" : "kcal",
+      "value" : 2.082
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:25:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:25:00Z",
+      "unit" : "kcal",
+      "value" : 4.82
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:26:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:26:00Z",
+      "unit" : "kcal",
+      "value" : 2.082
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:27:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:27:00Z",
+      "unit" : "kcal",
+      "value" : 1.234
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:31:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:31:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:33:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:33:00Z",
+      "unit" : "kcal",
+      "value" : 1.62
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:35:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:35:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:36:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:36:00Z",
+      "unit" : "kcal",
+      "value" : 0.617
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:37:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:37:00Z",
+      "unit" : "kcal",
+      "value" : 0.733
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:40:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:40:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:41:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:41:00Z",
+      "unit" : "kcal",
+      "value" : 0.116
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:42:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:42:00Z",
+      "unit" : "kcal",
+      "value" : 0.231
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:43:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:43:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T01:44:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T01:44:00Z",
+      "unit" : "kcal",
+      "value" : 0.501
+    },
+    {
+      "categoryId" : "active_energy",
+      "endDate" : "2026-11-29T02:23:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-11-29T02:23:00Z",
+      "unit" : "kcal",
+      "value" : 0.386
+    }
+  ],
+  "schema_version" : "1.0"
+}
