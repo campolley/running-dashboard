@@ -164,11 +164,12 @@
     .pill-legend {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px 12px;
       margin-bottom: 12px;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: var(--muted);
       font-weight: 500;
+      font-variant-numeric: tabular-nums;
     }
 
     .pill-legend span {
@@ -314,14 +315,8 @@
             </div>
             <div class="card-meta" id="range-zone-meta"></div>
           </div>
-          <p class="card-sub">Weekly time in cardio zones</p>
-          <div class="pill-legend">
-            <span><i class="dot" style="background:var(--z1)"></i>Z1</span>
-            <span><i class="dot" style="background:var(--z2)"></i>Z2</span>
-            <span><i class="dot" style="background:var(--z3)"></i>Z3</span>
-            <span><i class="dot" style="background:var(--z4)"></i>Z4</span>
-            <span><i class="dot" style="background:var(--z5)"></i>Z5</span>
-          </div>
+          <p class="card-sub">Weekly time in %HRR cardio zones</p>
+          <div class="pill-legend" id="zoneLegend"></div>
           <div class="chart-wrap"><canvas id="weeklyZonesChart"></canvas></div>
         </div>
 
@@ -338,7 +333,7 @@
           <p class="card-sub">ACSM O₂ cost ÷ %HRR (Swain–Leutholtz) · mL/kg/min</p>
           <div class="pill-legend">
             <span><i class="dot" style="background:var(--z1)"></i>Run Estimate</span>
-            <span><i class="dot" style="background:var(--pink)"></i>EWMA Fitness Trend</span>
+            <span><i class="dot" style="background:var(--pink)"></i>14-Day EWMA Trend</span>
           </div>
           <div class="chart-wrap"><canvas id="efficiencyChart"></canvas></div>
         </div>
@@ -354,6 +349,7 @@
   <script>
     let allRuns = [];
     let maxHrSetting = 197;
+    let rhrSetting = 50;
     let activeDays = 90;
     let activeLabel = '3M';
     const charts = { mileage: null, zones: null, vo2: null };
@@ -394,11 +390,22 @@
       return mon.toISOString().slice(0, 10);
     }
 
-    // Fallback Effective VO2max if data.json hasn't been rebuilt with build_data.py yet
+    function renderZoneLegend() {
+      const hrr = maxHrSetting - rhrSetting;
+      const b = (p) => Math.round(rhrSetting + p * hrr);
+      document.getElementById('zoneLegend').innerHTML = `
+        <span><i class="dot" style="background:var(--z1)"></i>Z1 ${b(0.5)}–${b(0.6)}</span>
+        <span><i class="dot" style="background:var(--z2)"></i>Z2 ${b(0.6)}–${b(0.7)}</span>
+        <span><i class="dot" style="background:var(--z3)"></i>Z3 ${b(0.7)}–${b(0.8)}</span>
+        <span><i class="dot" style="background:var(--z4)"></i>Z4 ${b(0.8)}–${b(0.9)}</span>
+        <span><i class="dot" style="background:var(--z5)"></i>Z5 ${b(0.9)}+</span>
+      `;
+    }
+
     function getRunVo2(run) {
       if (typeof run.vo2max === 'number') return run.vo2max;
       if (!run.miles || run.miles < 0.5 || !run.duration_min || run.duration_min < 8 || !run.avg_hr) return null;
-      const rhr = run.rhr_used || 55;
+      const rhr = run.rhr_used || rhrSetting;
       if (run.avg_hr <= rhr + 15) return null;
       const vMpm = (run.miles * 1609.344) / run.duration_min;
       const vo2 = 3.5 + 0.2 * vMpm;
@@ -698,6 +705,7 @@
           }
         }
       });
+    }
 
     function renderFeed() {
       const feedEl = document.getElementById('activityFeed');
@@ -709,7 +717,7 @@
         const zTotal = (z.z1||0)+(z.z2||0)+(z.z3||0)+(z.z4||0)+(z.z5||0) || 1;
         const vo2 = getRunVo2(run);
         const driftText = typeof run.hr_drift_pct === 'number'
-          ? `Cardiac drift: ${run.hr_drift_pct >= 0 ? '+' : ''}${run.hr_drift_pct}% · RHR baseline: ${run.rhr_used || 55} bpm`
+          ? `Cardiac drift: ${run.hr_drift_pct >= 0 ? '+' : ''}${run.hr_drift_pct}% · RHR baseline: ${run.rhr_used || rhrSetting} bpm`
           : `Tap to inspect heart rate profile`;
 
         const card = document.createElement('div');
@@ -772,22 +780,3 @@
           }
         });
         feedEl.appendChild(card);
-      });
-    }
-
-    fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' })
-      .then(r => r.json())
-      .then(data => {
-        allRuns = data.runs || [];
-        maxHrSetting = data.max_hr_setting || 197;
-        document.getElementById('status').textContent =
-          `${allRuns.length} runs · ${new Date(data.updated_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`;
-        renderOverview();
-        renderFeed();
-      })
-      .catch(() => {
-        document.getElementById('status').textContent = 'No data yet';
-      });
-  </script>
-</body>
-</html>
