@@ -1,0 +1,66 @@
+{
+  "app_version" : "1.0.2",
+  "date" : "2026-11-26",
+  "device" : "iPhone",
+  "generated_at" : "2026-12-19T02:27:47Z",
+  "latest_sample_at" : "2026-11-27T12:56:42Z",
+  "metrics" : {
+    "active_energy" : {
+      "total" : 400,
+      "unit" : "kcal"
+    },
+    "distance_walking_running" : {
+      "total" : 2.72,
+      "unit" : "km"
+    },
+    "heart_rate" : {
+      "avg" : 76,
+      "max" : 137,
+      "unit" : "count/min"
+    },
+    "respiratory_rate" : {
+      "sample_count" : 1,
+      "sleep_avg" : 13.6,
+      "unit" : "breaths/min"
+    },
+    "sleep" : {
+      "duration_minutes" : 488,
+      "sleep_end" : "2026-11-26T13:22:34Z",
+      "sleep_start" : "2026-11-26T04:48:04Z",
+      "stage_awake" : 38,
+      "stage_core" : 264,
+      "stage_deep" : 111,
+      "stage_rem" : 114,
+      "unit" : "min"
+    },
+    "steps" : {
+      "total" : 4415,
+      "unit" : "count"
+    },
+    "workouts" : {
+      "count" : 1,
+      "unit" : "workouts"
+    }
+  },
+  "schema_version" : "1.0",
+  "state_of_mind" : [
+
+  ],
+  "timezone" : "America/New_York",
+  "unavailable_categories" : [
+    "activity_rings",
+    "nutrition"
+  ],
+  "workouts" : [
+    {
+      "active_energy_kcal" : 130,
+      "duration_minutes" : 27,
+      "duration_seconds" : 1620,
+      "end_date" : "2026-11-26T18:06:00Z",
+      "has_route" : true,
+      "id" : "09B0C36F-9450-47E6-ABC4-671624196A95",
+      "start_date" : "2026-11-26T17:39:00Z",
+      "type" : "traditional_strength_training"
+    }
+  ]
+}
