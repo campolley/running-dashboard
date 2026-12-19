@@ -601,24 +601,40 @@
         }
       });
 
-      // 3. Effective VO2max + EWMA Trend
+      // 3. Effective VO2max + Time-Weighted EWMA Trend (Constant Time X-Axis)
       const vo2Runs = filtered
-        .map(r => ({ ...r, computedVo2: getRunVo2(r) }))
-        .filter(r => r.computedVo2 !== null);
+        .map(r => ({
+          ...r,
+          xMs: new Date(r.start_datetime).getTime(),
+          computedVo2: getRunVo2(r)
+        }))
+        .filter(r => r.computedVo2 !== null && !Number.isNaN(r.xMs))
+        .sort((a, b) => a.xMs - b.xMs);
 
-      const vo2Vals = vo2Runs.map(r => r.computedVo2);
-      const alpha = 0.25;
-      const ewma = [];
-      vo2Vals.forEach((v, i) => {
-        ewma.push(i === 0 ? v : +(alpha * v + (1 - alpha) * ewma[i - 1]).toFixed(1));
+      const tauDays = 14;
+      const runPoints = [];
+      const ewmaPoints = [];
+
+      vo2Runs.forEach((r, i) => {
+        const v = r.computedVo2;
+        runPoints.push({ x: r.xMs, y: v });
+
+        if (i === 0) {
+          ewmaPoints.push({ x: r.xMs, y: v });
+        } else {
+          const dtDays = Math.max((r.xMs - vo2Runs[i - 1].xMs) / 86400000, 0.25);
+          const alpha = 1 - Math.exp(-dtDays / tauDays);
+          const prev = ewmaPoints[i - 1].y;
+          ewmaPoints.push({ x: r.xMs, y: +(alpha * v + (1 - alpha) * prev).toFixed(1) });
+        }
       });
 
-      if (ewma.length) {
-        const latestTrend = ewma[ewma.length - 1];
-        const delta = +(latestTrend - ewma[0]).toFixed(1);
+      if (ewmaPoints.length) {
+        const latestTrend = ewmaPoints[ewmaPoints.length - 1].y;
+        const delta = +(latestTrend - ewmaPoints[0].y).toFixed(1);
         document.getElementById('latest-ef-headline').textContent = `${latestTrend} VO₂max`;
         document.getElementById('range-ef-meta').textContent =
-          ewma.length > 1 ? `${delta >= 0 ? '+' : ''}${delta} · ${activeLabel}` : activeLabel;
+          ewmaPoints.length > 1 ? `${delta >= 0 ? '+' : ''}${delta} · ${activeLabel}` : activeLabel;
       } else {
         document.getElementById('latest-ef-headline').textContent = '--';
         document.getElementById('range-ef-meta').textContent = '';
@@ -627,48 +643,61 @@
       charts.vo2 = new Chart(document.getElementById('efficiencyChart'), {
         type: 'line',
         data: {
-          labels: vo2Runs.map(r => formatShortDate(r.day)),
           datasets: [
             {
               label: 'Run Est. VO₂max',
-              data: vo2Vals,
+              data: runPoints,
               borderColor: 'rgba(90, 200, 250, 0.35)',
               backgroundColor: '#5ac8fa',
-              pointRadius: vo2Vals.length > 40 ? 2 : 3.5,
+              pointRadius: runPoints.length > 40 ? 2 : 3.5,
               pointHoverRadius: 5,
               borderWidth: 1.5,
-              tension: 0.2
+              tension: 0.15
             },
             {
               label: 'EWMA Trend',
-              data: ewma,
+              data: ewmaPoints,
               borderColor: '#ff375f',
               borderWidth: 2.5,
               pointRadius: 0,
-              tension: 0.35
+              tension: 0.25
             }
           ]
         },
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          interaction: { mode: 'index', intersect: false },
+          interaction: { mode: 'nearest', axis: 'x', intersect: false },
           plugins: {
             legend: { display: false },
             tooltip: {
               ...tooltipStyle,
               callbacks: {
+                title: (items) => {
+                  const run = items.length ? vo2Runs[items[0].dataIndex] : null;
+                  return run ? formatShortDate(run.day) : '';
+                },
                 afterBody: (items) => {
-                  const run = vo2Runs[items[0].dataIndex];
+                  const run = items.length ? vo2Runs[items[0].dataIndex] : null;
                   return run ? [`Pace: ${formatPace(run.pace_min_per_mile)} · Avg HR: ${Math.round(run.avg_hr)} bpm`] : [];
                 }
               }
             }
           },
-          scales: baseScales
+          scales: {
+            ...baseScales,
+            x: {
+              ...baseScales.x,
+              type: 'linear',
+              bounds: 'data',
+              ticks: {
+                ...baseScales.x.ticks,
+                callback: (val) => new Date(val).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
+              }
+            }
+          }
         }
       });
-    }
 
     function renderFeed() {
       const feedEl = document.getElementById('activityFeed');
