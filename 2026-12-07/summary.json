@@ -1,0 +1,82 @@
+{
+  "app_version" : "1.0.2",
+  "date" : "2026-12-07",
+  "device" : "iPhone",
+  "generated_at" : "2026-12-19T02:27:47Z",
+  "latest_sample_at" : "2026-12-08T05:00:00Z",
+  "metrics" : {
+    "active_energy" : {
+      "total" : 468,
+      "unit" : "kcal"
+    },
+    "distance_walking_running" : {
+      "total" : 6.34,
+      "unit" : "km"
+    },
+    "heart_rate" : {
+      "avg" : 78,
+      "max" : 106,
+      "unit" : "count/min"
+    },
+    "respiratory_rate" : {
+      "sample_count" : 1,
+      "sleep_avg" : 14,
+      "unit" : "breaths/min"
+    },
+    "sleep" : {
+      "duration_minutes" : 501,
+      "sleep_end" : "2026-12-07T12:04:38Z",
+      "sleep_start" : "2026-12-07T03:16:38Z",
+      "stage_awake" : 42,
+      "stage_core" : 290,
+      "stage_deep" : 103,
+      "stage_rem" : 108,
+      "unit" : "min"
+    },
+    "steps" : {
+      "total" : 8696,
+      "unit" : "count"
+    },
+    "workouts" : {
+      "count" : 2,
+      "unit" : "workouts"
+    }
+  },
+  "schema_version" : "1.0",
+  "state_of_mind" : [
+
+  ],
+  "timezone" : "America/New_York",
+  "unavailable_categories" : [
+    "activity_rings",
+    "nutrition"
+  ],
+  "workouts" : [
+    {
+      "active_energy_kcal" : 83,
+      "average_pace_seconds_per_km" : 904.987075,
+      "distance_km" : 1.79,
+      "distance_meters" : 1790.0808149703128,
+      "duration_minutes" : 27,
+      "duration_seconds" : 1620,
+      "end_date" : "2026-12-07T14:50:00Z",
+      "has_route" : true,
+      "id" : "D42679EE-8CCB-480C-8781-3F078748C1E1",
+      "start_date" : "2026-12-07T14:23:00Z",
+      "type" : "walking"
+    },
+    {
+      "active_energy_kcal" : 79,
+      "average_pace_seconds_per_km" : 846.503408,
+      "distance_km" : 1.7,
+      "distance_meters" : 1701.115419700094,
+      "duration_minutes" : 24,
+      "duration_seconds" : 1440,
+      "end_date" : "2026-12-07T18:02:00Z",
+      "has_route" : true,
+      "id" : "7C05FF1D-2AD5-40E1-BE65-9FE2673B9405",
+      "start_date" : "2026-12-07T17:38:00Z",
+      "type" : "walking"
+    }
+  ]
+}
