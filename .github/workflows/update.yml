@@ -1,0 +1,32 @@
+name: Build Running Dashboard Data
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data.json'
+  workflow_dispatch:
+
+concurrency:
+  group: build-running-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build data.json from Pulse Commit exports
+        run: python3 build_data.py
+
+      - name: Commit updated data.json
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add data.json
+          git commit -m "Update dashboard data.json" || exit 0
+          git push
