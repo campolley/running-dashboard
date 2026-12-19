@@ -309,4 +309,281 @@
 
         <div class="card">
           <div class="card-kicker" style="color: var(--z1);">
-            <span class="dot" style="background: var(--z1);">
+            <span class="dot" style="background: var(--z1);"></span>Aerobic Efficiency
+          </div>
+          <div class="card-title" id="latest-ef-headline">--</div>
+          <p class="card-sub">Speed ÷ Avg HR · Higher = better cardio efficiency</p>
+          <div class="pill-legend">
+            <span><i class="dot" style="background:var(--z1)"></i>Each Run</span>
+            <span><i class="dot" style="background:var(--pink)"></i>5-Run Trend</span>
+          </div>
+          <div class="chart-wrap"><canvas id="efficiencyChart"></canvas></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACTIVITIES -->
+    <div id="feed" class="view">
+      <div class="feed" id="activityFeed"></div>
+    </div>
+  </div>
+
+  <script>
+    function switchTab(id, btn) {
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    function formatPace(minPerMile) {
+      if (!minPerMile) return '--';
+      const mins = Math.floor(minPerMile);
+      const secs = Math.round((minPerMile - mins) * 60);
+      return `${mins}:${secs.toString().padStart(2, '0')} /mi`;
+    }
+
+    function formatShortDate(dateStr) {
+      const d = new Date(dateStr + 'T12:00:00');
+      return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    }
+
+    function getWeekStart(dateStr) {
+      const d = new Date(dateStr + 'T12:00:00');
+      const day = d.getDay();
+      const diff = d.getDate() - day + (day === 0 ? -6 : 1);
+      const mon = new Date(d.setDate(diff));
+      return mon.toISOString().slice(0, 10);
+    }
+
+    const baseScales = {
+      x: {
+        grid: { display: false },
+        border: { display: false },
+        ticks: { color: '#8e8e93', font: { size: 11, weight: '500' }, maxRotation: 0, autoSkipPadding: 10 }
+      },
+      y: {
+        position: 'right',
+        border: { display: false, dash: [4, 4] },
+        grid: { color: 'rgba(255,255,255,0.08)' },
+        ticks: { color: '#8e8e93', font: { size: 11 }, maxTicksLimit: 4 }
+      }
+    };
+
+    const tooltipStyle = {
+      backgroundColor: '#2c2c2e',
+      titleColor: '#ffffff',
+      bodyColor: '#e5e5ea',
+      borderColor: 'rgba(255,255,255,0.1)',
+      borderWidth: 1,
+      padding: 10,
+      cornerRadius: 10
+    };
+
+    fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' })
+      .then(r => r.json())
+      .then(data => {
+        const runs = data.runs || [];
+        document.getElementById('status').textContent =
+          `${runs.length} runs · ${new Date(data.updated_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`;
+
+        if (!runs.length) return;
+
+        // Group by week
+        const weeks = {};
+        runs.forEach(r => {
+          const wk = getWeekStart(r.day);
+          if (!weeks[wk]) weeks[wk] = { miles: 0, z1: 0, z2: 0, z3: 0, z4: 0, z5: 0 };
+          weeks[wk].miles += r.miles || 0;
+          ['z1','z2','z3','z4','z5'].forEach(z => weeks[wk][z] += (r.zones?.[z] || 0));
+        });
+
+        const weekKeys = Object.keys(weeks).sort();
+        const weekLabels = weekKeys.map(formatShortDate);
+        const latestWk = weeks[weekKeys[weekKeys.length - 1]];
+        const latestZoneTotal = Math.round(latestWk.z1 + latestWk.z2 + latestWk.z3 + latestWk.z4 + latestWk.z5);
+
+        document.getElementById('latest-mi-headline').textContent = `${latestWk.miles.toFixed(1)} mi this week`;
+        document.getElementById('latest-zone-headline').textContent = `${latestZoneTotal} min this week`;
+
+        // 1. Weekly Mileage
+        new Chart(document.getElementById('weeklyMileageChart'), {
+          type: 'bar',
+          data: {
+            labels: weekLabels,
+            datasets: [{
+              label: 'Miles',
+              data: weekKeys.map(k => +weeks[k].miles.toFixed(2)),
+              backgroundColor: '#ff375f',
+              borderRadius: 8,
+              borderSkipped: false,
+              maxBarThickness: 28
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: { ...tooltipStyle, callbacks: { label: ctx => ` ${ctx.parsed.y} mi` } }
+            },
+            scales: {
+              ...baseScales,
+              y: { ...baseScales.y, beginAtZero: true }
+            }
+          }
+        });
+
+        // 2. Weekly Cardio Zones (Apple Health pill-stacked look)
+        const zoneBarStyle = {
+          borderColor: '#1c1c1e',
+          borderWidth: 2,
+          borderRadius: 6,
+          borderSkipped: false,
+          maxBarThickness: 28
+        };
+
+        new Chart(document.getElementById('weeklyZonesChart'), {
+          type: 'bar',
+          data: {
+            labels: weekLabels,
+            datasets: [
+              { label: 'Z1', data: weekKeys.map(k => +weeks[k].z1.toFixed(1)), backgroundColor: '#5ac8fa', ...zoneBarStyle },
+              { label: 'Z2', data: weekKeys.map(k => +weeks[k].z2.toFixed(1)), backgroundColor: '#30d158', ...zoneBarStyle },
+              { label: 'Z3', data: weekKeys.map(k => +weeks[k].z3.toFixed(1)), backgroundColor: '#ffd60a', ...zoneBarStyle },
+              { label: 'Z4', data: weekKeys.map(k => +weeks[k].z4.toFixed(1)), backgroundColor: '#ff9f0a', ...zoneBarStyle },
+              { label: 'Z5', data: weekKeys.map(k => +weeks[k].z5.toFixed(1)), backgroundColor: '#ff453a', ...zoneBarStyle }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: { ...tooltipStyle, mode: 'index', intersect: false, callbacks: { label: ctx => ctx.parsed.y ? ` ${ctx.dataset.label}: ${ctx.parsed.y} min` : null } }
+            },
+            scales: {
+              x: { ...baseScales.x, stacked: true },
+              y: { ...baseScales.y, stacked: true, beginAtZero: true, ticks: { ...baseScales.y.ticks, callback: v => `${v}m` } }
+            }
+          }
+        });
+
+        // 3. Aerobic Efficiency
+        const efRuns = runs.filter(r => r.efficiency);
+        const efVals = efRuns.map(r => r.efficiency);
+        const rolling = efVals.map((_, i) => {
+          const slice = efVals.slice(Math.max(0, i - 4), i + 1);
+          return +(slice.reduce((a, b) => a + b, 0) / slice.length).toFixed(1);
+        });
+
+        document.getElementById('latest-ef-headline').textContent =
+          efVals.length ? `${efVals[efVals.length - 1]} latest` : '--';
+
+        new Chart(document.getElementById('efficiencyChart'), {
+          type: 'line',
+          data: {
+            labels: efRuns.map(r => formatShortDate(r.day)),
+            datasets: [
+              {
+                label: 'Run Efficiency',
+                data: efVals,
+                borderColor: 'rgba(90, 200, 250, 0.45)',
+                backgroundColor: '#5ac8fa',
+                pointRadius: 3.5,
+                pointHoverRadius: 5,
+                borderWidth: 1.5,
+                tension: 0.2
+              },
+              {
+                label: '5-Run Trend',
+                data: rolling,
+                borderColor: '#ff375f',
+                borderWidth: 2.5,
+                pointRadius: 0,
+                tension: 0.35
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+              legend: { display: false },
+              tooltip: tooltipStyle
+            },
+            scales: baseScales
+          }
+        });
+
+        // 4. Activities Feed
+        const feedEl = document.getElementById('activityFeed');
+        [...runs].reverse().forEach((run, idx) => {
+          const z = run.zones || {};
+          const zTotal = (z.z1||0)+(z.z2||0)+(z.z3||0)+(z.z4||0)+(z.z5||0) || 1;
+          const card = document.createElement('div');
+          card.className = 'run-card';
+          card.innerHTML = `
+            <div class="run-top">
+              <div class="run-title">${run.label}</div>
+              <div class="run-date">${formatShortDate(run.day)} · ${new Date(run.start_datetime).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}</div>
+            </div>
+            <div class="run-stats">
+              <div><div class="stat-label">Distance</div><div class="stat-val">${run.miles.toFixed(2)} mi</div></div>
+              <div><div class="stat-label">Pace</div><div class="stat-val">${formatPace(run.pace_min_per_mile)}</div></div>
+              <div><div class="stat-label">Time</div><div class="stat-val">${run.duration_min}m</div></div>
+              <div><div class="stat-label">Avg HR</div><div class="stat-val">${run.avg_hr ? Math.round(run.avg_hr) + ' bpm' : '--'}</div></div>
+              <div><div class="stat-label">Efficiency</div><div class="stat-val" style="color:var(--z2)">${run.efficiency ?? '--'}</div></div>
+            </div>
+            <div class="zone-bar">
+              ${(z.z1||0) ? `<div style="width:${z.z1/zTotal*100}%;background:var(--z1)"></div>` : ''}
+              ${(z.z2||0) ? `<div style="width:${z.z2/zTotal*100}%;background:var(--z2)"></div>` : ''}
+              ${(z.z3||0) ? `<div style="width:${z.z3/zTotal*100}%;background:var(--z3)"></div>` : ''}
+              ${(z.z4||0) ? `<div style="width:${z.z4/zTotal*100}%;background:var(--z4)"></div>` : ''}
+              ${(z.z5||0) ? `<div style="width:${z.z5/zTotal*100}%;background:var(--z5)"></div>` : ''}
+            </div>
+            <div class="zone-legend">
+              <span>Z1 ${z.z1||0}m</span><span>Z2 ${z.z2||0}m</span><span>Z3 ${z.z3||0}m</span><span>Z4 ${z.z4||0}m</span><span>Z5 ${z.z5||0}m</span>
+            </div>
+            <div class="hr-detail"><canvas id="hr-chart-${idx}"></canvas></div>
+          `;
+
+          let chartRendered = false;
+          card.addEventListener('click', () => {
+            card.classList.toggle('open');
+            if (!chartRendered && run.hr_series?.length) {
+              chartRendered = true;
+              new Chart(document.getElementById(`hr-chart-${idx}`), {
+                type: 'line',
+                data: {
+                  labels: run.hr_series.map(p => new Date(p.t).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })),
+                  datasets: [{
+                    label: 'BPM',
+                    data: run.hr_series.map(p => p.bpm),
+                    borderColor: '#ff375f',
+                    backgroundColor: 'rgba(255, 55, 95, 0.14)',
+                    borderWidth: 2,
+                    pointRadius: 0,
+                    fill: true,
+                    tension: 0.3
+                  }]
+                },
+                options: {
+                  responsive: true,
+                  maintainAspectRatio: false,
+                  plugins: { legend: { display: false }, tooltip: tooltipStyle },
+                  scales: baseScales
+                }
+              });
+            }
+          });
+          feedEl.appendChild(card);
+        });
+      })
+      .catch(() => {
+        document.getElementById('status').textContent = 'No data yet';
+      });
+  </script>
+</body>
+</html>
