@@ -1,0 +1,14 @@
+{
+  "active_energy_kcal" : 95,
+  "average_pace_seconds_per_km" : 1007.972028,
+  "distance_km" : 1.79,
+  "distance_meters" : 1785.7638400650587,
+  "duration_minutes" : 30,
+  "duration_seconds" : 1800,
+  "end_date" : "2026-12-04T16:31:00Z",
+  "has_route" : true,
+  "id" : "78CD3E25-FD88-43F0-B965-74C955D3373A",
+  "schema_version" : "1.0",
+  "start_date" : "2026-12-04T16:01:00Z",
+  "type" : "walking"
+}
