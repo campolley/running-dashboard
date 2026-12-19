@@ -1,0 +1,82 @@
+{
+  "app_version" : "1.0.2",
+  "date" : "2026-12-18",
+  "device" : "iPhone",
+  "generated_at" : "2026-12-19T02:27:30Z",
+  "latest_sample_at" : "2026-12-19T01:50:10Z",
+  "metrics" : {
+    "active_energy" : {
+      "total" : 729,
+      "unit" : "kcal"
+    },
+    "distance_walking_running" : {
+      "total" : 8.69,
+      "unit" : "km"
+    },
+    "heart_rate" : {
+      "avg" : 74,
+      "max" : 156,
+      "unit" : "count/min"
+    },
+    "respiratory_rate" : {
+      "sample_count" : 1,
+      "sleep_avg" : 14,
+      "unit" : "breaths/min"
+    },
+    "sleep" : {
+      "duration_minutes" : 459,
+      "sleep_end" : "2026-12-18T11:42:05Z",
+      "sleep_start" : "2026-12-18T03:46:35Z",
+      "stage_awake" : 26,
+      "stage_core" : 218,
+      "stage_deep" : 128,
+      "stage_rem" : 113,
+      "unit" : "min"
+    },
+    "steps" : {
+      "total" : 11800,
+      "unit" : "count"
+    },
+    "workouts" : {
+      "count" : 2,
+      "unit" : "workouts"
+    }
+  },
+  "schema_version" : "1.0",
+  "state_of_mind" : [
+
+  ],
+  "timezone" : "America/New_York",
+  "unavailable_categories" : [
+    "activity_rings",
+    "nutrition"
+  ],
+  "workouts" : [
+    {
+      "active_energy_kcal" : 383,
+      "average_pace_seconds_per_km" : 496.505284,
+      "distance_km" : 4.48,
+      "distance_meters" : 4476.6452042429955,
+      "duration_minutes" : 37,
+      "duration_seconds" : 2222.677999973297,
+      "end_date" : "2026-12-18T12:46:27Z",
+      "has_route" : true,
+      "id" : "7257C406-B215-4E3D-AF67-55F53B481385",
+      "start_date" : "2026-12-18T12:09:20Z",
+      "type" : "outdoor_run"
+    },
+    {
+      "active_energy_kcal" : 81,
+      "average_pace_seconds_per_km" : 815.980903,
+      "distance_km" : 1.91,
+      "distance_meters" : 1911.8094482421875,
+      "duration_minutes" : 26,
+      "duration_seconds" : 1560,
+      "end_date" : "2026-12-18T17:24:00Z",
+      "has_route" : true,
+      "id" : "C964A9F3-81B5-4BFF-8D1F-238AE675DBB7",
+      "start_date" : "2026-12-18T16:58:00Z",
+      "type" : "walking"
+    }
+  ]
+}
