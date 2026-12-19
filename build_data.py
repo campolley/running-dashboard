@@ -3,9 +3,11 @@ import json
 import os
 import re
 from datetime import datetime, timezone
+from statistics import median
 
 # Adjust if you know your exact tested max HR (220 - 23 = 197)
 MAX_HR = 197
+DEFAULT_RHR = 55.0
 RUN_TYPES = {"outdoor_run", "indoor_run", "running", "treadmill_running", "trail_running"}
 
 
@@ -28,8 +30,10 @@ def get_zone(bpm):
     return "z0"
 
 
-def load_hr_samples(day_folders):
-    samples = []
+def load_hr_data(day_folders):
+    all_samples = []
+    daily_rhr = {}
+
     for folder in day_folders:
         hr_path = os.path.join(folder, "samples", "heart_rate.json")
         if not os.path.isfile(hr_path):
@@ -43,6 +47,7 @@ def load_hr_samples(day_folders):
         rows = raw if isinstance(raw, list) else (
             raw.get("samples") or raw.get("data") or raw.get("records") or []
         )
+        day_bpms = []
         for s in rows:
             if not isinstance(s, dict):
                 continue
@@ -50,10 +55,26 @@ def load_hr_samples(day_folders):
             bpm = s.get("bpm") or s.get("value") or s.get("quantity") or s.get("heart_rate")
             dt = parse_iso(ts_str)
             if dt and isinstance(bpm, (int, float)) and bpm > 0:
-                samples.append((dt, ts_str, float(bpm)))
+                val = float(bpm)
+                all_samples.append((dt, ts_str, val))
+                day_bpms.append(val)
 
-    samples.sort(key=lambda x: x[0])
-    return samples
+        # Estimate daily resting HR from 5th percentile of samples (sleeping/quiet baseline)
+        if len(day_bpms) >= 20:
+            day_bpms.sort()
+            p5 = day_bpms[max(0, int(len(day_bpms) * 0.05))]
+            if 38 <= p5 <= 80:
+                daily_rhr[folder] = round(p5, 1)
+
+    all_samples.sort(key=lambda x: x[0])
+    return all_samples, daily_rhr
+
+
+def get_smoothed_rhr(day, sorted_rhr_days, daily_rhr):
+    recent = [daily_rhr[d] for d in sorted_rhr_days if d <= day][-14:]
+    if not recent and daily_rhr:
+        recent = list(daily_rhr.values())[:14]
+    return round(median(recent), 1) if recent else DEFAULT_RHR
 
 
 def main():
@@ -62,7 +83,8 @@ def main():
         if os.path.isdir(d) and re.match(r"^\d{4}-\d{2}-\d{2}$", d)
     )
 
-    all_hr = load_hr_samples(day_folders)
+    all_hr, daily_rhr = load_hr_data(day_folders)
+    sorted_rhr_days = sorted(daily_rhr.keys())
     seen_ids = set()
     runs = []
 
@@ -101,7 +123,6 @@ def main():
             distance_m = w.get("distance_meters") or ((w.get("distance_km") or 0) * 1000.0)
             miles = distance_m / 1609.344
 
-            # Match HR samples inside this run's start/end window
             run_hr = [(ts, bpm) for dt, ts, bpm in all_hr if start_dt <= dt <= end_dt]
             bpms = [bpm for _, bpm in run_hr]
 
@@ -117,14 +138,28 @@ def main():
                 for z in zones:
                     zones[z] = round((counts[z] / total) * duration_min, 1)
 
-            # Efficiency Factor: (meters/min) / avg_hr * 100
-            ef = None
-            if distance_m > 0 and avg_hr:
-                ef = round(((distance_m / duration_min) / avg_hr) * 100, 1)
+            # Effective VO2max: ACSM running O2 cost + Swain & Leutholtz (1997) %HRR = %VO2R
+            rhr = get_smoothed_rhr(day, sorted_rhr_days, daily_rhr)
+            vo2max = None
+            if miles >= 0.5 and duration_min >= 8 and avg_hr and avg_hr > rhr + 15:
+                v_mpm = distance_m / duration_min
+                vo2 = 3.5 + 0.2 * v_mpm
+                pct_hrr = (avg_hr - rhr) / (MAX_HR - rhr)
+                if 0.25 <= pct_hrr <= 1.05:
+                    vo2max = round(3.5 + (vo2 - 3.5) / pct_hrr, 1)
+
+            # Cardiac drift (2nd half vs 1st half HR after initial 15% warm-up)
+            hr_drift_pct = None
+            if len(bpms) >= 12 and duration_min >= 15:
+                trimmed = bpms[int(len(bpms) * 0.15):]
+                mid = len(trimmed) // 2
+                if mid >= 4:
+                    h1 = sum(trimmed[:mid]) / mid
+                    h2 = sum(trimmed[mid:]) / (len(trimmed) - mid)
+                    if h1 > 0:
+                        hr_drift_pct = round(((h2 - h1) / h1) * 100, 1)
 
             pace_min_per_mile = round(duration_min / miles, 2) if miles > 0 else None
-
-            # Downsample HR chart points to max ~120 points per run to keep data.json fast
             step = max(1, len(run_hr) // 120)
             hr_series = [{"t": ts, "bpm": round(bpm)} for ts, bpm in run_hr[::step]]
 
@@ -140,7 +175,10 @@ def main():
                 "calories": round(w.get("active_energy_kcal") or 0),
                 "avg_hr": avg_hr,
                 "max_hr": max_hr,
-                "efficiency": ef,
+                "rhr_used": rhr,
+                "vo2max": vo2max,
+                "efficiency": vo2max,
+                "hr_drift_pct": hr_drift_pct,
                 "zones": zones,
                 "hr_series": hr_series,
             })
