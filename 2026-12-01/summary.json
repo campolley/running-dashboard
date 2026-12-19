@@ -1,0 +1,82 @@
+{
+  "app_version" : "1.0.2",
+  "date" : "2026-12-01",
+  "device" : "iPhone",
+  "generated_at" : "2026-12-19T02:27:47Z",
+  "latest_sample_at" : "2026-12-02T11:05:30Z",
+  "metrics" : {
+    "active_energy" : {
+      "total" : 528,
+      "unit" : "kcal"
+    },
+    "distance_walking_running" : {
+      "total" : 7.17,
+      "unit" : "km"
+    },
+    "heart_rate" : {
+      "avg" : 78,
+      "max" : 133,
+      "unit" : "count/min"
+    },
+    "respiratory_rate" : {
+      "sample_count" : 1,
+      "sleep_avg" : 13.8,
+      "unit" : "breaths/min"
+    },
+    "sleep" : {
+      "duration_minutes" : 497,
+      "sleep_end" : "2026-12-01T11:18:31Z",
+      "sleep_start" : "2026-12-01T02:31:01Z",
+      "stage_awake" : 64,
+      "stage_core" : 246,
+      "stage_deep" : 132,
+      "stage_rem" : 119,
+      "unit" : "min"
+    },
+    "steps" : {
+      "total" : 9999,
+      "unit" : "count"
+    },
+    "workouts" : {
+      "count" : 2,
+      "unit" : "workouts"
+    }
+  },
+  "schema_version" : "1.0",
+  "state_of_mind" : [
+
+  ],
+  "timezone" : "America/New_York",
+  "unavailable_categories" : [
+    "activity_rings",
+    "nutrition"
+  ],
+  "workouts" : [
+    {
+      "active_energy_kcal" : 175,
+      "average_pace_seconds_per_km" : 932.387293,
+      "distance_km" : 3.15,
+      "distance_meters" : 3153.196124578741,
+      "duration_minutes" : 49,
+      "duration_seconds" : 2940,
+      "end_date" : "2026-12-01T17:47:00Z",
+      "has_route" : true,
+      "id" : "62CE96D2-C5A3-464D-9EC6-134C418F2902",
+      "start_date" : "2026-12-01T16:58:00Z",
+      "type" : "walking"
+    },
+    {
+      "active_energy_kcal" : 58,
+      "average_pace_seconds_per_km" : 1253.011752,
+      "distance_km" : 0.77,
+      "distance_meters" : 766.1540272891668,
+      "duration_minutes" : 16,
+      "duration_seconds" : 960,
+      "end_date" : "2026-12-01T21:36:00Z",
+      "has_route" : true,
+      "id" : "07B16F60-B6E9-4914-9E81-2CBA01CFF493",
+      "start_date" : "2026-12-01T21:20:00Z",
+      "type" : "walking"
+    }
+  ]
+}
