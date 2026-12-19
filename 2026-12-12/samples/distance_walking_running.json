@@ -1,0 +1,411 @@
+{
+  "category" : "distance_walking_running",
+  "samples" : [
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T10:58:06Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T10:58:03Z",
+      "unit" : "km",
+      "value" : 0.014363527462817728
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T11:34:48Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T11:27:06Z",
+      "unit" : "km",
+      "value" : 0.17719645298458636
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T11:39:20Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T11:38:31Z",
+      "unit" : "km",
+      "value" : 0.05752530856244266
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T12:47:42Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T12:45:21Z",
+      "unit" : "km",
+      "value" : 0.10775949711538851
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T13:27:24Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T13:18:12Z",
+      "unit" : "km",
+      "value" : 0.06801100383978337
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T14:10:46Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T14:06:03Z",
+      "unit" : "km",
+      "value" : 0.21075976205151528
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T14:20:28Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T14:18:05Z",
+      "unit" : "km",
+      "value" : 0.17771294149011374
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T16:04:45Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T15:58:10Z",
+      "unit" : "km",
+      "value" : 0.04903160694055259
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T16:28:58Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T16:19:10Z",
+      "unit" : "km",
+      "value" : 0.8502727864068002
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T16:38:35Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T16:29:10Z",
+      "unit" : "km",
+      "value" : 0.38829997735470534
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T16:42:21Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T16:40:18Z",
+      "unit" : "km",
+      "value" : 0.07574607014656067
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T17:47:55Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T17:37:59Z",
+      "unit" : "km",
+      "value" : 0.8750288760033436
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T17:57:24Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T17:47:55Z",
+      "unit" : "km",
+      "value" : 0.6673489692639559
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T18:07:48Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T17:57:52Z",
+      "unit" : "km",
+      "value" : 0.48325580812059343
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T18:11:39Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T18:07:50Z",
+      "unit" : "km",
+      "value" : 0.12890123188868166
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T18:31:37Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T18:28:50Z",
+      "unit" : "km",
+      "value" : 0.018914773422759025
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T18:50:10Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T18:40:15Z",
+      "unit" : "km",
+      "value" : 0.6073012508782558
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T18:56:40Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T18:50:10Z",
+      "unit" : "km",
+      "value" : 0.07898058691248298
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T19:01:15Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T19:01:02Z",
+      "unit" : "km",
+      "value" : 0.018676714131142944
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T19:55:54Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T19:45:59Z",
+      "unit" : "km",
+      "value" : 0.48581297336472196
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T20:05:50Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T19:55:54Z",
+      "unit" : "km",
+      "value" : 0.5110273770410567
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T20:14:43Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T20:05:50Z",
+      "unit" : "km",
+      "value" : 0.48359045503102244
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T20:47:50Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T20:37:54Z",
+      "unit" : "km",
+      "value" : 0.6012979976921342
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T20:57:45Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T20:47:50Z",
+      "unit" : "km",
+      "value" : 0.447027266997844
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T21:07:40Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T20:57:45Z",
+      "unit" : "km",
+      "value" : 0.6162320831906982
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T21:17:35Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T21:07:40Z",
+      "unit" : "km",
+      "value" : 0.6548620709180832
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T21:27:26Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T21:17:35Z",
+      "unit" : "km",
+      "value" : 0.6058235464114696
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T21:37:18Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T21:27:54Z",
+      "unit" : "km",
+      "value" : 0.26580588921858
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T21:46:40Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T21:40:46Z",
+      "unit" : "km",
+      "value" : 0.2894414988635108
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T21:56:20Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T21:53:23Z",
+      "unit" : "km",
+      "value" : 0.14889684370113537
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T22:08:57Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T22:03:26Z",
+      "unit" : "km",
+      "value" : 0.10155542460642755
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T22:42:50Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T22:33:00Z",
+      "unit" : "km",
+      "value" : 0.4598127185250632
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T22:50:19Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T22:43:15Z",
+      "unit" : "km",
+      "value" : 0.43442747365124523
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T23:23:41Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T23:17:46Z",
+      "unit" : "km",
+      "value" : 0.4900915919430554
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-12T23:39:02Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-12T23:33:18Z",
+      "unit" : "km",
+      "value" : 0.025714787078555672
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-13T00:51:40Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-13T00:41:44Z",
+      "unit" : "km",
+      "value" : 0.11758356540929527
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-13T01:01:35Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-13T00:51:40Z",
+      "unit" : "km",
+      "value" : 0.7547511185491458
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-13T01:11:15Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-13T01:01:35Z",
+      "unit" : "km",
+      "value" : 0.6196669904561714
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-13T01:21:44Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-13T01:11:48Z",
+      "unit" : "km",
+      "value" : 0.7048093707328662
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-13T01:31:31Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-13T01:21:44Z",
+      "unit" : "km",
+      "value" : 0.6428909180690534
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-13T01:42:00Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-13T01:32:04Z",
+      "unit" : "km",
+      "value" : 0.6971225312305614
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-13T01:51:55Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-13T01:42:00Z",
+      "unit" : "km",
+      "value" : 0.648550886136014
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-13T02:00:13Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-13T01:51:55Z",
+      "unit" : "km",
+      "value" : 0.40275496315583587
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-13T02:36:13Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-13T02:35:07Z",
+      "unit" : "km",
+      "value" : 0.018042869926895945
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-13T02:52:16Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-13T02:50:05Z",
+      "unit" : "km",
+      "value" : 0.012345749579835683
+    }
+  ],
+  "schema_version" : "1.0"
+}
