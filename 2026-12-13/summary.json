@@ -1,0 +1,121 @@
+{
+  "app_version" : "1.0.2",
+  "date" : "2026-12-13",
+  "device" : "iPhone",
+  "generated_at" : "2026-12-19T02:27:47Z",
+  "latest_sample_at" : "2026-12-14T11:15:00Z",
+  "metrics" : {
+    "active_energy" : {
+      "total" : 679,
+      "unit" : "kcal"
+    },
+    "distance_walking_running" : {
+      "total" : 10.58,
+      "unit" : "km"
+    },
+    "heart_rate" : {
+      "avg" : 88,
+      "max" : 145,
+      "unit" : "count/min"
+    },
+    "respiratory_rate" : {
+      "sample_count" : 1,
+      "sleep_avg" : 13.4,
+      "unit" : "breaths/min"
+    },
+    "sleep" : {
+      "duration_minutes" : 426,
+      "sleep_end" : "2026-12-13T11:40:30Z",
+      "sleep_start" : "2026-12-13T04:12:00Z",
+      "stage_awake" : 36,
+      "stage_core" : 256,
+      "stage_deep" : 92,
+      "stage_rem" : 79,
+      "unit" : "min"
+    },
+    "steps" : {
+      "total" : 14102,
+      "unit" : "count"
+    },
+    "workouts" : {
+      "count" : 5,
+      "unit" : "workouts"
+    }
+  },
+  "schema_version" : "1.0",
+  "state_of_mind" : [
+
+  ],
+  "timezone" : "America/New_York",
+  "unavailable_categories" : [
+    "activity_rings",
+    "nutrition"
+  ],
+  "workouts" : [
+    {
+      "active_energy_kcal" : 141,
+      "average_pace_seconds_per_km" : 913.636516,
+      "distance_km" : 3.22,
+      "distance_meters" : 3217.909912109375,
+      "duration_minutes" : 49,
+      "duration_seconds" : 2940,
+      "end_date" : "2026-12-13T15:23:00Z",
+      "has_route" : true,
+      "id" : "81322FA9-316F-4FEE-8973-7FECA8CB199E",
+      "start_date" : "2026-12-13T14:34:00Z",
+      "type" : "walking"
+    },
+    {
+      "active_energy_kcal" : 156,
+      "average_pace_seconds_per_km" : 899.390397,
+      "distance_km" : 2.94,
+      "distance_meters" : 2935.321533203125,
+      "duration_minutes" : 44,
+      "duration_seconds" : 2640,
+      "end_date" : "2026-12-13T16:21:00Z",
+      "has_route" : true,
+      "id" : "2F3A76F1-1678-488E-B1BC-D25F8428480C",
+      "start_date" : "2026-12-13T15:37:00Z",
+      "type" : "walking"
+    },
+    {
+      "active_energy_kcal" : 73,
+      "average_pace_seconds_per_km" : 803.011361,
+      "distance_km" : 1.42,
+      "distance_meters" : 1419.6561279296875,
+      "duration_minutes" : 19,
+      "duration_seconds" : 1140,
+      "end_date" : "2026-12-13T17:41:00Z",
+      "has_route" : true,
+      "id" : "1F18486F-975F-4DF1-84D0-5F313770E93D",
+      "start_date" : "2026-12-13T17:22:00Z",
+      "type" : "walking"
+    },
+    {
+      "active_energy_kcal" : 67,
+      "average_pace_seconds_per_km" : 826.787411,
+      "distance_km" : 1.16,
+      "distance_meters" : 1161.1207275390625,
+      "duration_minutes" : 16,
+      "duration_seconds" : 960,
+      "end_date" : "2026-12-13T19:06:00Z",
+      "has_route" : true,
+      "id" : "D7BC9039-905C-4C56-8AE7-7C3B0CE3A227",
+      "start_date" : "2026-12-13T18:50:00Z",
+      "type" : "walking"
+    },
+    {
+      "active_energy_kcal" : 47,
+      "average_pace_seconds_per_km" : 666.012035,
+      "distance_km" : 0.99,
+      "distance_meters" : 990.9730834960938,
+      "duration_minutes" : 11,
+      "duration_seconds" : 660,
+      "end_date" : "2026-12-13T19:29:00Z",
+      "has_route" : true,
+      "id" : "EB11BC11-A032-4A1E-B67C-E7D3F753C8EC",
+      "start_date" : "2026-12-13T19:18:00Z",
+      "type" : "walking"
+    }
+  ]
+}
