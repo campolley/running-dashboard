@@ -705,7 +705,7 @@
           }
         }
       });
-    }  //
+    }
 
     function renderFeed() {
       const feedEl = document.getElementById('activityFeed');
@@ -780,3 +780,24 @@
           }
         });
         feedEl.appendChild(card);
+      });
+    }
+
+    fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' })
+      .then(r => r.json())
+      .then(data => {
+        allRuns = data.runs || [];
+        maxHrSetting = data.max_hr_setting || 197;
+        rhrSetting = data.rhr_setting || 50;
+        document.getElementById('status').textContent =
+          `${allRuns.length} runs · ${new Date(data.updated_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`;
+        renderZoneLegend();
+        renderOverview();
+        renderFeed();
+      })
+      .catch(() => {
+        document.getElementById('status').textContent = 'No data yet';
+      });
+  </script>
+</body>
+</html>
