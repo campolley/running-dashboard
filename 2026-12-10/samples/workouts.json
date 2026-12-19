@@ -1,0 +1,63 @@
+{
+  "category" : "workouts",
+  "samples" : [
+    {
+      "categoryId" : "workouts",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "workout" : {
+        "activeEnergyKcal" : 68,
+        "distanceKm" : 1.47,
+        "distanceMeters" : 1473.1319580078125,
+        "durationMinutes" : 21,
+        "durationSeconds" : 1260,
+        "endDate" : "2026-12-10T14:42:00Z",
+        "id" : "F8477B41-5EC3-4FE1-A776-527E7717D04D",
+        "route" : [
+
+        ],
+        "startDate" : "2026-12-10T14:21:00Z",
+        "type" : "walking"
+      }
+    },
+    {
+      "categoryId" : "workouts",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "workout" : {
+        "activeEnergyKcal" : 109,
+        "distanceKm" : 2.42,
+        "distanceMeters" : 2423.52587890625,
+        "durationMinutes" : 33,
+        "durationSeconds" : 1980,
+        "endDate" : "2026-12-10T17:46:00Z",
+        "id" : "BD735A36-7AB4-48C3-9C6E-EC29EC195699",
+        "route" : [
+
+        ],
+        "startDate" : "2026-12-10T17:13:00Z",
+        "type" : "walking"
+      }
+    },
+    {
+      "categoryId" : "workouts",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "workout" : {
+        "activeEnergyKcal" : 82,
+        "distanceKm" : 1.85,
+        "distanceMeters" : 1846.475830078125,
+        "durationMinutes" : 25,
+        "durationSeconds" : 1500,
+        "endDate" : "2026-12-10T20:40:00Z",
+        "id" : "A9496D87-FEE7-4976-8929-A40F8145B1AE",
+        "route" : [
+
+        ],
+        "startDate" : "2026-12-10T20:15:00Z",
+        "type" : "walking"
+      }
+    }
+  ],
+  "schema_version" : "1.0"
+}
