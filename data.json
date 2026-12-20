@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:18:20.404722+00:00",
+  "updated_at": "2026-12-20T18:18:57.406292+00:00",
   "max_hr_setting": 197,
   "rhr_setting": 50.0,
   "runs": [
@@ -1839,6 +1839,90 @@
         {
           "t": "2026-12-18T12:46:27Z",
           "bpm": 156
+        }
+      ]
+    },
+    {
+      "id": "4D86D402-4919-4A08-B822-FDF8F8A0EBCD",
+      "day": "2026-12-20",
+      "start_datetime": "2026-12-20T17:23:31Z",
+      "activity": "outdoor_run",
+      "label": "Outdoor Run",
+      "miles": 1.01,
+      "duration_min": 8.5,
+      "pace_min_per_mile": 8.41,
+      "calories": 103,
+      "avg_hr": 182.8,
+      "max_hr": 188,
+      "rhr_used": 50.0,
+      "vo2max": 45.9,
+      "efficiency": 45.9,
+      "hr_drift_pct": null,
+      "zones": {
+        "z1": 0.0,
+        "z2": 0.0,
+        "z3": 0.0,
+        "z4": 4.2,
+        "z5": 4.2
+      },
+      "hr_series": [
+        {
+          "t": "2026-12-20T17:28:21Z",
+          "bpm": 178
+        },
+        {
+          "t": "2026-12-20T17:32:01Z",
+          "bpm": 188
+        }
+      ]
+    },
+    {
+      "id": "70E2A65C-F6CC-411C-AAD6-23494E2D5193",
+      "day": "2026-12-20",
+      "start_datetime": "2026-12-20T17:35:27Z",
+      "activity": "outdoor_run",
+      "label": "Outdoor Run",
+      "miles": 1.82,
+      "duration_min": 25.1,
+      "pace_min_per_mile": 13.82,
+      "calories": 251,
+      "avg_hr": 148.5,
+      "max_hr": 152,
+      "rhr_used": 50.0,
+      "vo2max": 38.3,
+      "efficiency": 38.3,
+      "hr_drift_pct": null,
+      "zones": {
+        "z1": 0.0,
+        "z2": 25.1,
+        "z3": 0.0,
+        "z4": 0.0,
+        "z5": 0.0
+      },
+      "hr_series": [
+        {
+          "t": "2026-12-20T17:40:21Z",
+          "bpm": 143
+        },
+        {
+          "t": "2026-12-20T17:45:25Z",
+          "bpm": 148
+        },
+        {
+          "t": "2026-12-20T17:50:30Z",
+          "bpm": 151
+        },
+        {
+          "t": "2026-12-20T17:55:34Z",
+          "bpm": 149
+        },
+        {
+          "t": "2026-12-20T18:00:35Z",
+          "bpm": 152
+        },
+        {
+          "t": "2026-12-20T18:00:42Z",
+          "bpm": 149
         }
       ]
     }
