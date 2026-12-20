@@ -1,0 +1,11 @@
+{
+  "active_energy_kcal" : 279,
+  "duration_minutes" : 51,
+  "duration_seconds" : 3060,
+  "end_date" : "2026-12-20T13:37:00Z",
+  "has_route" : true,
+  "id" : "3ED734D8-ACE8-476C-832E-58A7B0D04F34",
+  "schema_version" : "1.0",
+  "start_date" : "2026-12-20T12:46:00Z",
+  "type" : "traditional_strength_training"
+}
