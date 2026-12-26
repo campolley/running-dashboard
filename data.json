@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:18:57.406292+00:00",
+  "updated_at": "2026-12-26T13:55:31.521876+00:00",
   "max_hr_setting": 197,
   "rhr_setting": 50.0,
   "runs": [
@@ -1925,6 +1925,31 @@
           "bpm": 149
         }
       ]
+    },
+    {
+      "id": "7165D4E5-9ED4-4CA3-B614-079A9B560526",
+      "day": "2026-12-26",
+      "start_datetime": "2026-12-26T13:04:35Z",
+      "activity": "outdoor_run",
+      "label": "Outdoor Run",
+      "miles": 3.08,
+      "duration_min": 38.9,
+      "pace_min_per_mile": 12.64,
+      "calories": 405,
+      "avg_hr": null,
+      "max_hr": null,
+      "rhr_used": 50.0,
+      "vo2max": null,
+      "efficiency": null,
+      "hr_drift_pct": null,
+      "zones": {
+        "z1": 0.0,
+        "z2": 0.0,
+        "z3": 0.0,
+        "z4": 0.0,
+        "z5": 0.0
+      },
+      "hr_series": []
     }
   ]
 }
