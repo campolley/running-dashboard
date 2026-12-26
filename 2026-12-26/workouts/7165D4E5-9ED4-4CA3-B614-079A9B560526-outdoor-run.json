@@ -1,0 +1,14 @@
+{
+  "active_energy_kcal" : 405,
+  "average_pace_seconds_per_km" : 471.278691,
+  "distance_km" : 4.95,
+  "distance_meters" : 4951.821592167611,
+  "duration_minutes" : 39,
+  "duration_seconds" : 2333.6879999637604,
+  "end_date" : "2026-12-26T13:43:32Z",
+  "has_route" : false,
+  "id" : "7165D4E5-9ED4-4CA3-B614-079A9B560526",
+  "schema_version" : "1.0",
+  "start_date" : "2026-12-26T13:04:35Z",
+  "type" : "outdoor_run"
+}

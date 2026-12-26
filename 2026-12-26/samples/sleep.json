@@ -1,0 +1,825 @@
+{
+  "category" : "sleep",
+  "samples" : [
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T05:06:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "dcb34c0957f9d6065c44b5164303c55efb1171c7",
+        "HKMetadataKeySyncIdentifier" : "dcb34c0957f9d6065c44b5164303c55efb1171c7",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T05:03:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T05:07:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "e356d9f801671a4c51eeaf98835cfe3079f5efa0",
+        "HKMetadataKeySyncIdentifier" : "e356d9f801671a4c51eeaf98835cfe3079f5efa0",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T05:06:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T05:15:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "9eedb72a5a01e84ce13995411a0ad1e1ae250067",
+        "HKMetadataKeySyncIdentifier" : "9eedb72a5a01e84ce13995411a0ad1e1ae250067",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T05:07:29Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T05:32:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "808f4cab924c53124c46d9dcc52af8bfc9759c3f",
+        "HKMetadataKeySyncIdentifier" : "808f4cab924c53124c46d9dcc52af8bfc9759c3f",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T05:15:59Z",
+      "value" : 4
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T05:42:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "76c640c756374e24af297f63ff8b78ac904a45bd",
+        "HKMetadataKeySyncIdentifier" : "76c640c756374e24af297f63ff8b78ac904a45bd",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T05:32:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T05:48:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "f56f3e883db169419095c5f463c37987a0e5b78d",
+        "HKMetadataKeySyncIdentifier" : "f56f3e883db169419095c5f463c37987a0e5b78d",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T05:42:59Z",
+      "value" : 4
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T05:54:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "f3124dcf66274e0b1f9d9a88a235f576330e9da5",
+        "HKMetadataKeySyncIdentifier" : "f3124dcf66274e0b1f9d9a88a235f576330e9da5",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T05:48:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T06:01:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "6a2fe3b4407a06ec5e5a158dd5ba358f07526bb3",
+        "HKMetadataKeySyncIdentifier" : "6a2fe3b4407a06ec5e5a158dd5ba358f07526bb3",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T05:54:29Z",
+      "value" : 4
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T06:05:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "d2280ce46cfd980acdcaa8a7174a9fb2df415d4a",
+        "HKMetadataKeySyncIdentifier" : "d2280ce46cfd980acdcaa8a7174a9fb2df415d4a",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T06:01:29Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T06:06:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "6521929d0bbafa844d727d455da0a66617da8f36",
+        "HKMetadataKeySyncIdentifier" : "6521929d0bbafa844d727d455da0a66617da8f36",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T06:05:29Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T06:10:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "0085b6aadb679a800bd32af9d6e40b1c6fbf568a",
+        "HKMetadataKeySyncIdentifier" : "0085b6aadb679a800bd32af9d6e40b1c6fbf568a",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T06:06:29Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T06:24:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "e598f43b898bc5587e0ed253150252353460bdd2",
+        "HKMetadataKeySyncIdentifier" : "e598f43b898bc5587e0ed253150252353460bdd2",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T06:10:29Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T06:32:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "7daa5ae17b079a496b755a13eb1a13483c63c7c0",
+        "HKMetadataKeySyncIdentifier" : "7daa5ae17b079a496b755a13eb1a13483c63c7c0",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T06:24:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T06:40:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "bc02fb369b04e0947ddc0f55fca8d0c9000e7833",
+        "HKMetadataKeySyncIdentifier" : "bc02fb369b04e0947ddc0f55fca8d0c9000e7833",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T06:32:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T06:41:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "c93fe85ab93243674fc8fc3d229880f0ec3cd45d",
+        "HKMetadataKeySyncIdentifier" : "c93fe85ab93243674fc8fc3d229880f0ec3cd45d",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T06:40:29Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T06:53:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "bd4244cc63db936df2d7f8c36f7d1241c641fb58",
+        "HKMetadataKeySyncIdentifier" : "bd4244cc63db936df2d7f8c36f7d1241c641fb58",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T06:41:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T07:01:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "0a2722f11006d5596d7dbe02a0483aa2ea1b8d20",
+        "HKMetadataKeySyncIdentifier" : "0a2722f11006d5596d7dbe02a0483aa2ea1b8d20",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T06:53:29Z",
+      "value" : 4
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T07:43:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "75395ea4cc47b7359bcc54570d02c9889c4ac930",
+        "HKMetadataKeySyncIdentifier" : "75395ea4cc47b7359bcc54570d02c9889c4ac930",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T07:01:29Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T07:45:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "3e213c7daff7f15de7c0623cb495f854570e8a31",
+        "HKMetadataKeySyncIdentifier" : "3e213c7daff7f15de7c0623cb495f854570e8a31",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T07:43:29Z",
+      "value" : 4
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T07:47:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "b92b98e7bfd8ba6e18708abd5d434b6f497847d3",
+        "HKMetadataKeySyncIdentifier" : "b92b98e7bfd8ba6e18708abd5d434b6f497847d3",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T07:45:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T07:48:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "6cc68f3ae86d71d8808b0065f28e66e73f7ba438",
+        "HKMetadataKeySyncIdentifier" : "6cc68f3ae86d71d8808b0065f28e66e73f7ba438",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T07:47:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T07:51:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "eeb56f17a8c5b702a98e306016ba560805071730",
+        "HKMetadataKeySyncIdentifier" : "eeb56f17a8c5b702a98e306016ba560805071730",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T07:48:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T07:55:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "5d1c733a4324a7cfca342e288dbfcc7ef88e7e2a",
+        "HKMetadataKeySyncIdentifier" : "5d1c733a4324a7cfca342e288dbfcc7ef88e7e2a",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T07:51:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T07:56:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "74d4990c861268b94c75aa3e7a92b3069cb3c77f",
+        "HKMetadataKeySyncIdentifier" : "74d4990c861268b94c75aa3e7a92b3069cb3c77f",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T07:55:59Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T07:57:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "3311b7bdf490b57a3885e692591944cf101638f8",
+        "HKMetadataKeySyncIdentifier" : "3311b7bdf490b57a3885e692591944cf101638f8",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T07:56:29Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T08:05:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "d3a8c7fae60beb4e7416e23a3b49a4c4d1017940",
+        "HKMetadataKeySyncIdentifier" : "d3a8c7fae60beb4e7416e23a3b49a4c4d1017940",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T07:57:59Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T08:06:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "c1b96eb7b5ed42aff290ab701a65e4f248fa4722",
+        "HKMetadataKeySyncIdentifier" : "c1b96eb7b5ed42aff290ab701a65e4f248fa4722",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T08:05:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T08:32:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "7949a7188191aaf7a46c5da87e97e8a7b1a99a61",
+        "HKMetadataKeySyncIdentifier" : "7949a7188191aaf7a46c5da87e97e8a7b1a99a61",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T08:06:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T08:38:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "dab006ec897f7cdf57cd04e05884e3e5e5641152",
+        "HKMetadataKeySyncIdentifier" : "dab006ec897f7cdf57cd04e05884e3e5e5641152",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T08:32:59Z",
+      "value" : 4
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T08:39:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "e2952d1527c7a72b16fd7ba9a1ff193068206af3",
+        "HKMetadataKeySyncIdentifier" : "e2952d1527c7a72b16fd7ba9a1ff193068206af3",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T08:38:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T08:45:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "e17ee6e32335b2a77d0810d92e3e49f81bc69e1e",
+        "HKMetadataKeySyncIdentifier" : "e17ee6e32335b2a77d0810d92e3e49f81bc69e1e",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T08:39:29Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T08:47:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "29a66caa73a1c0757890b20d882c12faea32d1f5",
+        "HKMetadataKeySyncIdentifier" : "29a66caa73a1c0757890b20d882c12faea32d1f5",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T08:45:29Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T08:50:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "6cd845b4a69869caaae51ea78697cf5217d33046",
+        "HKMetadataKeySyncIdentifier" : "6cd845b4a69869caaae51ea78697cf5217d33046",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T08:47:29Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T08:52:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "4543ab53c6ca191091fac31c61e6ce481853631c",
+        "HKMetadataKeySyncIdentifier" : "4543ab53c6ca191091fac31c61e6ce481853631c",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T08:50:59Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T08:53:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "948ea87a8f2fd931ad4d4afe57bdf5c2dfa2098e",
+        "HKMetadataKeySyncIdentifier" : "948ea87a8f2fd931ad4d4afe57bdf5c2dfa2098e",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T08:52:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T09:05:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "e031b6415b8f6ed4252cc145d3a3fd66733be3b9",
+        "HKMetadataKeySyncIdentifier" : "e031b6415b8f6ed4252cc145d3a3fd66733be3b9",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T08:53:29Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T09:05:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "8aa4c12df492b4bae660537f616f20b19c3c3c2c",
+        "HKMetadataKeySyncIdentifier" : "8aa4c12df492b4bae660537f616f20b19c3c3c2c",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T09:05:29Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T09:12:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "95678ad987c8dd5243abd414c21f734e9e8bee8b",
+        "HKMetadataKeySyncIdentifier" : "95678ad987c8dd5243abd414c21f734e9e8bee8b",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T09:05:59Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T09:14:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "e04d58ebea95f82ef237929cae89094742597f2a",
+        "HKMetadataKeySyncIdentifier" : "e04d58ebea95f82ef237929cae89094742597f2a",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T09:12:29Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T09:36:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "c5f99cde26be8c9945b01ed5e607a1c9a520a3ee",
+        "HKMetadataKeySyncIdentifier" : "c5f99cde26be8c9945b01ed5e607a1c9a520a3ee",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T09:14:29Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:01:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "cc21aefdc384284d28eab86019f88467211054fd",
+        "HKMetadataKeySyncIdentifier" : "cc21aefdc384284d28eab86019f88467211054fd",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T09:36:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:05:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "9b19025fbc212b5d906ff9ee98ff1704b265ff6f",
+        "HKMetadataKeySyncIdentifier" : "9b19025fbc212b5d906ff9ee98ff1704b265ff6f",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:01:29Z",
+      "value" : 4
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:06:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "005701e4bd22f32ea566525db293e471b7b66775",
+        "HKMetadataKeySyncIdentifier" : "005701e4bd22f32ea566525db293e471b7b66775",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:05:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:07:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "3a0300a1ff1f9122ca4ecc5a150b03321bbf3f78",
+        "HKMetadataKeySyncIdentifier" : "3a0300a1ff1f9122ca4ecc5a150b03321bbf3f78",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:06:29Z",
+      "value" : 4
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:34:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "07c1c1b960cbe1178aa3c0a9b4ab30a68ed6b5be",
+        "HKMetadataKeySyncIdentifier" : "07c1c1b960cbe1178aa3c0a9b4ab30a68ed6b5be",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:07:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:35:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "28a789b4c500507a2d6cb517472a9c96fce6a4fc",
+        "HKMetadataKeySyncIdentifier" : "28a789b4c500507a2d6cb517472a9c96fce6a4fc",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:34:29Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:38:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "402625e094cfa88cbb5286ab7afc7b8ca113be60",
+        "HKMetadataKeySyncIdentifier" : "402625e094cfa88cbb5286ab7afc7b8ca113be60",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:35:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:41:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "90923cddcf3ac02c03fed5cb82bf0e2b9b485822",
+        "HKMetadataKeySyncIdentifier" : "90923cddcf3ac02c03fed5cb82bf0e2b9b485822",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:38:59Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:42:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "b1770816f6eaf665f7a3362c3e0041f365f58fba",
+        "HKMetadataKeySyncIdentifier" : "b1770816f6eaf665f7a3362c3e0041f365f58fba",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:41:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:42:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "bb370957e8ffe122f8ab4143870625a2ab139c17",
+        "HKMetadataKeySyncIdentifier" : "bb370957e8ffe122f8ab4143870625a2ab139c17",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:42:29Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:43:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "2d00558c528281b18be13ac5ec3630789ca293ef",
+        "HKMetadataKeySyncIdentifier" : "2d00558c528281b18be13ac5ec3630789ca293ef",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:42:59Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:46:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "e1afe9bc3bc54a1168397a8417bf8fcfbc5e0fc0",
+        "HKMetadataKeySyncIdentifier" : "e1afe9bc3bc54a1168397a8417bf8fcfbc5e0fc0",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:43:29Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T10:47:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "8a5e7a95f357e339fc832d94b0917f21be70fe36",
+        "HKMetadataKeySyncIdentifier" : "8a5e7a95f357e339fc832d94b0917f21be70fe36",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:46:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T11:12:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "ceeb54e86a2d0e8e133d9893ee2a523e71ccde4c",
+        "HKMetadataKeySyncIdentifier" : "ceeb54e86a2d0e8e133d9893ee2a523e71ccde4c",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T10:47:29Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T11:13:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "445cbd15769587f16c80e3825ea77713bbb53c01",
+        "HKMetadataKeySyncIdentifier" : "445cbd15769587f16c80e3825ea77713bbb53c01",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T11:12:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T11:20:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "e6b1c5a482720a7052ac956f529dcc67a316fcc1",
+        "HKMetadataKeySyncIdentifier" : "e6b1c5a482720a7052ac956f529dcc67a316fcc1",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T11:13:59Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T11:21:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "a0ae8c7c99953b95666c4f20ca8f95fcc167044c",
+        "HKMetadataKeySyncIdentifier" : "a0ae8c7c99953b95666c4f20ca8f95fcc167044c",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T11:20:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T11:23:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "a2a76f6f9b02690c8bbf1d2861c689bb2fd7426a",
+        "HKMetadataKeySyncIdentifier" : "a2a76f6f9b02690c8bbf1d2861c689bb2fd7426a",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T11:21:59Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T11:24:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "77d227be65f369386ce25b2a77cfff16b1a8ab51",
+        "HKMetadataKeySyncIdentifier" : "77d227be65f369386ce25b2a77cfff16b1a8ab51",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T11:23:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T11:26:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "0fe28654c5885c72db9602a1b5cce7f265f44c1c",
+        "HKMetadataKeySyncIdentifier" : "0fe28654c5885c72db9602a1b5cce7f265f44c1c",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T11:24:29Z",
+      "value" : 5
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T11:27:29Z",
+      "metadata" : {
+        "HKExternalUUID" : "e1e8d80d924a7592525a8cee635cfda52ad0f7af",
+        "HKMetadataKeySyncIdentifier" : "e1e8d80d924a7592525a8cee635cfda52ad0f7af",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T11:26:59Z",
+      "value" : 2
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T11:46:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "caf947ab374818cf355e8cc8e6e4793f56edced3",
+        "HKMetadataKeySyncIdentifier" : "caf947ab374818cf355e8cc8e6e4793f56edced3",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T11:27:29Z",
+      "value" : 3
+    },
+    {
+      "categoryId" : "sleep",
+      "endDate" : "2026-12-26T11:47:59Z",
+      "metadata" : {
+        "HKExternalUUID" : "0b634547e79bc74e0572a1415dfd2a7e5823cf33",
+        "HKMetadataKeySyncIdentifier" : "0b634547e79bc74e0572a1415dfd2a7e5823cf33",
+        "HKMetadataKeySyncVersion" : "1798285728"
+      },
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-26T11:46:59Z",
+      "value" : 2
+    }
+  ],
+  "schema_version" : "1.0"
+}

@@ -1,0 +1,25 @@
+{
+  "category" : "workouts",
+  "samples" : [
+    {
+      "categoryId" : "workouts",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "workout" : {
+        "activeEnergyKcal" : 405,
+        "distanceKm" : 4.95,
+        "distanceMeters" : 4951.821592167611,
+        "durationMinutes" : 39,
+        "durationSeconds" : 2333.6879999637604,
+        "endDate" : "2026-12-26T13:43:32Z",
+        "id" : "7165D4E5-9ED4-4CA3-B614-079A9B560526",
+        "route" : [
+
+        ],
+        "startDate" : "2026-12-26T13:04:35Z",
+        "type" : "outdoor_run"
+      }
+    }
+  ],
+  "schema_version" : "1.0"
+}
