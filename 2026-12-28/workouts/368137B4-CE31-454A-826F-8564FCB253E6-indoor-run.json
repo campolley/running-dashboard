@@ -1,0 +1,14 @@
+{
+  "active_energy_kcal" : 204,
+  "average_pace_seconds_per_km" : 510.751773,
+  "distance_km" : 2.67,
+  "distance_meters" : 2671.5110400000003,
+  "duration_minutes" : 23,
+  "duration_seconds" : 1364.4790000915527,
+  "end_date" : "2026-12-28T12:28:40Z",
+  "has_route" : false,
+  "id" : "368137B4-CE31-454A-826F-8564FCB253E6",
+  "schema_version" : "1.0",
+  "start_date" : "2026-12-28T12:05:40Z",
+  "type" : "indoor_run"
+}

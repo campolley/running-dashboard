@@ -1,0 +1,24 @@
+{
+  "category" : "distance_walking_running",
+  "samples" : [
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-28T11:19:33Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-28T11:16:16Z",
+      "unit" : "km",
+      "value" : 0.0816787556852214
+    },
+    {
+      "categoryId" : "distance_walking_running",
+      "endDate" : "2026-12-28T12:04:46Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-28T11:55:01Z",
+      "unit" : "km",
+      "value" : 0.1733885711748153
+    }
+  ],
+  "schema_version" : "1.0"
+}

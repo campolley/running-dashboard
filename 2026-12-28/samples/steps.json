@@ -1,0 +1,636 @@
+{
+  "category" : "steps",
+  "samples" : [
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:17:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:16:00Z",
+      "unit" : "count",
+      "value" : 22
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:19:33Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-28T11:16:16Z",
+      "unit" : "count",
+      "value" : 103
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:18:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:17:00Z",
+      "unit" : "count",
+      "value" : 1
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:19:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:18:00Z",
+      "unit" : "count",
+      "value" : 15
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:20:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:19:00Z",
+      "unit" : "count",
+      "value" : 27
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:21:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:20:00Z",
+      "unit" : "count",
+      "value" : 2
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:35:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:34:00Z",
+      "unit" : "count",
+      "value" : 3
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:47:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:46:00Z",
+      "unit" : "count",
+      "value" : 2
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:54:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:53:00Z",
+      "unit" : "count",
+      "value" : 40
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:55:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:54:00Z",
+      "unit" : "count",
+      "value" : 13
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:56:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:55:00Z",
+      "unit" : "count",
+      "value" : 16
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:04:46Z",
+      "sourceBundleId" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+      "sourceName" : "iPhone 85",
+      "startDate" : "2026-12-28T11:55:01Z",
+      "unit" : "count",
+      "value" : 222
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:57:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:56:00Z",
+      "unit" : "count",
+      "value" : 56
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T11:59:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:58:00Z",
+      "unit" : "count",
+      "value" : 17
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:00:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T11:59:00Z",
+      "unit" : "count",
+      "value" : 16
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:01:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:00:00Z",
+      "unit" : "count",
+      "value" : 16
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:02:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:01:00Z",
+      "unit" : "count",
+      "value" : 5
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:03:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:02:00Z",
+      "unit" : "count",
+      "value" : 38
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:04:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:03:00Z",
+      "unit" : "count",
+      "value" : 51
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:05:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:04:00Z",
+      "unit" : "count",
+      "value" : 34
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:06:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:05:00Z",
+      "unit" : "count",
+      "value" : 21
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:06:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:05:40Z",
+      "unit" : "count",
+      "value" : 24
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:06:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:06:10Z",
+      "unit" : "count",
+      "value" : 68
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:07:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:06:40Z",
+      "unit" : "count",
+      "value" : 79
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:07:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:07:10Z",
+      "unit" : "count",
+      "value" : 79
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:08:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:07:40Z",
+      "unit" : "count",
+      "value" : 79
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:08:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:08:10Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:09:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:08:40Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:09:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:09:10Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:10:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:09:40Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:10:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:10:10Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:11:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:10:40Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:11:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:11:10Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:12:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:11:40Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:12:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:12:10Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:13:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:12:40Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:13:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:13:10Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:14:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:13:40Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:14:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:14:10Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:15:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:14:40Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:15:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:15:10Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:16:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:15:40Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:16:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:16:10Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:17:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:16:40Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:17:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:17:10Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:18:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:17:40Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:18:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:18:10Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:19:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:18:40Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:19:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:19:10Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:20:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:19:40Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:20:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:20:10Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:21:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:20:40Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:21:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:21:10Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:22:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:21:40Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:22:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:22:10Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:23:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:22:40Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:23:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:23:10Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:24:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:23:40Z",
+      "unit" : "count",
+      "value" : 76
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:24:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:24:10Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:25:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:24:40Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:25:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:25:10Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:26:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:25:40Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:26:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:26:10Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:27:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:26:40Z",
+      "unit" : "count",
+      "value" : 78
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:27:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:27:10Z",
+      "unit" : "count",
+      "value" : 77
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:28:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:27:40Z",
+      "unit" : "count",
+      "value" : 72
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:28:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:28:10Z",
+      "unit" : "count",
+      "value" : 40
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:30:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:29:00Z",
+      "unit" : "count",
+      "value" : 51
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:31:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:30:00Z",
+      "unit" : "count",
+      "value" : 38
+    },
+    {
+      "categoryId" : "steps",
+      "endDate" : "2026-12-28T12:31:01Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-28T12:31:00Z",
+      "unit" : "count",
+      "value" : 3
+    }
+  ],
+  "schema_version" : "1.0"
+}

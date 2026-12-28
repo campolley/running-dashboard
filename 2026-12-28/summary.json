@@ -1,0 +1,69 @@
+{
+  "app_version" : "1.0.2",
+  "date" : "2026-12-28",
+  "device" : "iPhone",
+  "generated_at" : "2026-12-28T12:32:10Z",
+  "latest_sample_at" : "2026-12-28T12:31:01Z",
+  "metrics" : {
+    "active_energy" : {
+      "total" : 201,
+      "unit" : "kcal"
+    },
+    "distance_walking_running" : {
+      "total" : 0.26,
+      "unit" : "km"
+    },
+    "heart_rate" : {
+      "avg" : 59,
+      "max" : 140,
+      "unit" : "count/min"
+    },
+    "respiratory_rate" : {
+      "sample_count" : 1,
+      "sleep_avg" : 14.4,
+      "unit" : "breaths/min"
+    },
+    "sleep" : {
+      "duration_minutes" : 509,
+      "sleep_end" : "2026-12-28T11:10:18Z",
+      "sleep_start" : "2026-12-28T02:21:18Z",
+      "stage_awake" : 32,
+      "stage_core" : 302,
+      "stage_deep" : 103,
+      "stage_rem" : 104,
+      "unit" : "min"
+    },
+    "steps" : {
+      "total" : 2479,
+      "unit" : "count"
+    },
+    "workouts" : {
+      "count" : 1,
+      "unit" : "workouts"
+    }
+  },
+  "schema_version" : "1.0",
+  "state_of_mind" : [
+
+  ],
+  "timezone" : "America/Chicago",
+  "unavailable_categories" : [
+    "activity_rings",
+    "nutrition"
+  ],
+  "workouts" : [
+    {
+      "active_energy_kcal" : 204,
+      "average_pace_seconds_per_km" : 510.751773,
+      "distance_km" : 2.67,
+      "distance_meters" : 2671.5110400000003,
+      "duration_minutes" : 23,
+      "duration_seconds" : 1364.4790000915527,
+      "end_date" : "2026-12-28T12:28:40Z",
+      "has_route" : false,
+      "id" : "368137B4-CE31-454A-826F-8564FCB253E6",
+      "start_date" : "2026-12-28T12:05:40Z",
+      "type" : "indoor_run"
+    }
+  ]
+}
