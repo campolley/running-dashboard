@@ -65,7 +65,7 @@ def main():
 
     all_hr = load_hr_samples(day_folders)
     seen_ids = set()
-    runs = []
+    activities = []
 
     for day in day_folders:
         workouts_dir = os.path.join(day, "workouts")
@@ -81,9 +81,8 @@ def main():
             except Exception:
                 continue
 
-            w_type = (w.get("type") or w.get("activity") or "").lower()
-            if w_type not in RUN_TYPES:
-                continue
+            w_type = (w.get("type") or w.get("activity") or "unknown").lower()
+            is_run = w_type in RUN_TYPES
 
             wid = w.get("id") or os.path.basename(path)
             if wid in seen_ids:
@@ -99,8 +98,6 @@ def main():
 
             duration_sec = w.get("duration_seconds") or max((end_dt - start_dt).total_seconds(), 1)
             duration_min = duration_sec / 60.0
-            distance_m = w.get("distance_meters") or ((w.get("distance_km") or 0) * 1000.0)
-            miles = distance_m / 1609.344
 
             run_hr = [(ts, bpm) for dt, ts, bpm in all_hr if start_dt <= dt <= end_dt]
             bpms = [bpm for _, bpm in run_hr]
@@ -118,35 +115,48 @@ def main():
                 for z in zones:
                     zones[z] = round((counts[z] / total) * duration_min, 1)
 
-            # Effective VO2max: ACSM O2 cost + Swain & Leutholtz (1997) %HRR = %VO2R
+            # Skip non-run activities that have no Zone 1+ time
+            if not is_run and sum(zones.values()) == 0:
+                continue
+
+            # Running-only metrics
+            miles = 0.0
+            pace_min_per_mile = None
             vo2max = None
-            if miles >= 0.5 and duration_min >= 8 and avg_hr and avg_hr > RESTING_HR + 15:
-                v_mpm = distance_m / duration_min
-                vo2 = 3.5 + 0.2 * v_mpm
-                pct_hrr = (avg_hr - RESTING_HR) / (MAX_HR - RESTING_HR)
-                if 0.25 <= pct_hrr <= 1.05:
-                    vo2max = round(3.5 + (vo2 - 3.5) / pct_hrr, 1)
-
-            # Cardiac drift (2nd half vs 1st half HR after initial 15% warm-up)
             hr_drift_pct = None
-            if len(bpms) >= 12 and duration_min >= 15:
-                trimmed = bpms[int(len(bpms) * 0.15):]
-                mid = len(trimmed) // 2
-                if mid >= 4:
-                    h1 = sum(trimmed[:mid]) / mid
-                    h2 = sum(trimmed[mid:]) / (len(trimmed) - mid)
-                    if h1 > 0:
-                        hr_drift_pct = round(((h2 - h1) / h1) * 100, 1)
 
-            pace_min_per_mile = round(duration_min / miles, 2) if miles > 0 else None
+            if is_run:
+                distance_m = w.get("distance_meters") or ((w.get("distance_km") or 0) * 1000.0)
+                miles = distance_m / 1609.344
+                pace_min_per_mile = round(duration_min / miles, 2) if miles > 0 else None
+
+                # Effective VO2max: ACSM O2 cost + Swain & Leutholtz (1997) %HRR = %VO2R
+                if miles >= 0.5 and duration_min >= 8 and avg_hr and avg_hr > RESTING_HR + 15:
+                    v_mpm = distance_m / duration_min
+                    vo2 = 3.5 + 0.2 * v_mpm
+                    pct_hrr = (avg_hr - RESTING_HR) / (MAX_HR - RESTING_HR)
+                    if 0.25 <= pct_hrr <= 1.05:
+                        vo2max = round(3.5 + (vo2 - 3.5) / pct_hrr, 1)
+
+                # Cardiac drift (2nd half vs 1st half HR after initial 15% warm-up)
+                if len(bpms) >= 12 and duration_min >= 15:
+                    trimmed = bpms[int(len(bpms) * 0.15):]
+                    mid = len(trimmed) // 2
+                    if mid >= 4:
+                        h1 = sum(trimmed[:mid]) / mid
+                        h2 = sum(trimmed[mid:]) / (len(trimmed) - mid)
+                        if h1 > 0:
+                            hr_drift_pct = round(((h2 - h1) / h1) * 100, 1)
+
             step = max(1, len(run_hr) // 120)
             hr_series = [{"t": ts, "bpm": round(bpm)} for ts, bpm in run_hr[::step]]
 
-            runs.append({
+            activities.append({
                 "id": wid,
                 "day": day,
                 "start_datetime": start_str,
                 "activity": w_type,
+                "is_run": is_run,
                 "label": w_type.replace("_", " ").title(),
                 "miles": round(miles, 2),
                 "duration_min": round(duration_min, 1),
@@ -162,17 +172,18 @@ def main():
                 "hr_series": hr_series,
             })
 
-    runs.sort(key=lambda r: r["start_datetime"])
+    activities.sort(key=lambda r: r["start_datetime"])
 
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump({
             "updated_at": datetime.now(timezone.utc).isoformat(),
             "max_hr_setting": MAX_HR,
             "rhr_setting": RESTING_HR,
-            "runs": runs,
+            "runs": activities,
         }, f, indent=2)
 
-    print(f"Built data.json with {len(runs)} runs from {len(day_folders)} day folders.")
+    run_count = sum(1 for a in activities if a["is_run"])
+    print(f"Built data.json with {len(activities)} activities ({run_count} runs) from {len(day_folders)} day folders.")
 
 
 if __name__ == "__main__":
