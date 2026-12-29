@@ -1,0 +1,23 @@
+{
+  "active_energy_kcal" : 227,
+  "average_pace_seconds_per_km" : 865.242959,
+  "avg_hr" : 147.42353827655168,
+  "distance_km" : 1.67,
+  "distance_meters" : 1670.088134765625,
+  "duration_minutes" : 24,
+  "duration_seconds" : 1445.0320000648499,
+  "elapsed_seconds" : 1452.406000137329,
+  "end_date" : "2026-12-29T15:20:36Z",
+  "has_route" : false,
+  "heart_rate_method" : "samples_in_window",
+  "heart_rate_sample_count" : 4,
+  "id" : "5F0C0BFE-B74A-4A80-A27F-287794008992",
+  "max_hr" : 151.6949207227665,
+  "moving_seconds" : 1445.0320000648499,
+  "moving_time_method" : "workout_events",
+  "schema_version" : "1.0",
+  "source_bundle_id" : "com.ouraring.oura",
+  "source_name" : "Oura",
+  "start_date" : "2026-12-29T14:56:24Z",
+  "type" : "walking"
+}
