@@ -1,0 +1,95 @@
+{
+  "app_version" : "1.2.0",
+  "date" : "2026-12-30",
+  "device" : "iPhone",
+  "generated_at" : "2026-12-30T16:42:34Z",
+  "latest_sample_at" : "2026-12-30T16:41:25Z",
+  "metrics" : {
+    "active_energy" : {
+      "total" : 390,
+      "unit" : "kcal"
+    },
+    "distance_walking_running" : {
+      "total" : 3.84,
+      "unit" : "km"
+    },
+    "heart_rate" : {
+      "avg" : 64,
+      "max" : 172,
+      "unit" : "count/min"
+    },
+    "respiratory_rate" : {
+      "sample_count" : 1,
+      "sleep_avg" : 14,
+      "unit" : "breaths/min"
+    },
+    "sleep" : {
+      "duration_minutes" : 521,
+      "sleep_end" : "2026-12-30T12:05:30Z",
+      "sleep_start" : "2026-12-30T02:55:00Z",
+      "stage_awake" : 49,
+      "stage_core" : 349,
+      "stage_deep" : 81,
+      "stage_rem" : 92,
+      "unit" : "min"
+    },
+    "steps" : {
+      "total" : 5110,
+      "unit" : "count"
+    },
+    "workouts" : {
+      "count" : 1,
+      "unit" : "workouts"
+    }
+  },
+  "schema_version" : "1.0",
+  "source_totals" : {
+    "active_energy" : {
+      "deduplicated" : false,
+      "sources" : [
+        {
+          "source_bundle_id" : "com.ouraring.oura",
+          "source_name" : "Oura",
+          "total" : 421
+        },
+        {
+          "source_bundle_id" : "com.apple.health.870F96B4-2773-4480-874D-480C629E483D",
+          "source_name" : "iPhone 85",
+          "total" : 324
+        }
+      ],
+      "unit" : "kcal"
+    }
+  },
+  "state_of_mind" : [
+
+  ],
+  "timezone" : "America/Chicago",
+  "unavailable_categories" : [
+
+  ],
+  "workouts" : [
+    {
+      "active_energy_kcal" : 341,
+      "average_pace_seconds_per_km" : 493.691919,
+      "avg_hr" : 151.1113910888969,
+      "distance_km" : 4.21,
+      "distance_meters" : 4207.931949574924,
+      "duration_minutes" : 35,
+      "duration_seconds" : 2077.4219999313354,
+      "elapsed_seconds" : 2089.2060000896454,
+      "end_date" : "2026-12-30T16:41:12Z",
+      "has_route" : true,
+      "heart_rate_method" : "samples_in_window",
+      "heart_rate_sample_count" : 7,
+      "id" : "41EC770F-9A0D-437C-837E-039E5A4606BD",
+      "max_hr" : 171.3832390892203,
+      "moving_seconds" : 2077.4219999313354,
+      "moving_time_method" : "workout_events",
+      "source_bundle_id" : "com.ouraring.oura",
+      "source_name" : "Oura",
+      "start_date" : "2026-12-30T16:06:22Z",
+      "type" : "outdoor_run"
+    }
+  ]
+}
