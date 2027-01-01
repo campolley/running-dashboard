@@ -1,0 +1,3138 @@
+{
+  "category" : "heart_rate",
+  "samples" : [
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:01:15Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:01:15Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:07:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:02:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:06:15Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:06:15Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:12:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:07:30Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:11:15Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:11:15Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:17:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:12:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:16:15Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:16:15Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:22:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:17:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:21:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:21:14Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:27:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:22:30Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:26:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:26:14Z",
+      "unit" : "count/min",
+      "value" : 58
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:32:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:27:30Z",
+      "unit" : "count/min",
+      "value" : 58
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:31:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:31:14Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:37:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:32:30Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:36:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:36:14Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:42:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:37:30Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:41:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:41:14Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:47:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:42:30Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:46:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:46:14Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:52:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:47:30Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:51:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:51:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:57:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:52:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T06:56:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:56:14Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:02:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T06:57:30Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:01:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:01:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:07:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:02:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:06:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:06:14Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:12:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:07:30Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:11:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:11:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:17:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:12:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:16:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:16:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:22:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:17:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:21:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:21:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:27:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:22:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:26:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:26:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:32:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:27:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:31:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:31:14Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:37:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:32:30Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:36:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:36:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:42:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:37:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:41:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:41:14Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:47:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:42:30Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:46:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:46:14Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:52:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:47:30Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:51:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:51:14Z",
+      "unit" : "count/min",
+      "value" : 59
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:57:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:52:30Z",
+      "unit" : "count/min",
+      "value" : 59
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T07:56:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:56:14Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:02:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T07:57:30Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:01:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:01:14Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:07:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:02:30Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:06:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:06:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:12:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:07:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:11:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:11:14Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:17:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:12:30Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:16:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:16:14Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:22:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:17:30Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:21:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:21:14Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:27:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:22:30Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:26:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:26:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:32:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:27:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:31:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:31:14Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:37:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:32:30Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:36:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:36:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:42:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:37:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:41:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:41:14Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:47:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:42:30Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:46:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:46:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:52:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:47:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:51:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:51:14Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:57:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:52:30Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T08:56:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:56:14Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:02:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T08:57:30Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:01:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:01:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:07:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:02:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:06:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:06:14Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:12:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:07:30Z",
+      "unit" : "count/min",
+      "value" : 56
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:11:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:11:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:17:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:12:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:16:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:16:14Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:22:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:17:30Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:21:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:21:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:27:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:22:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:26:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:26:14Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:32:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:27:30Z",
+      "unit" : "count/min",
+      "value" : 54
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:31:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:31:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:37:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:32:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:36:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:36:14Z",
+      "unit" : "count/min",
+      "value" : 59
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:42:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:37:30Z",
+      "unit" : "count/min",
+      "value" : 59
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:41:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:41:14Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:47:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:42:30Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:46:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:46:14Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:52:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:47:30Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:51:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:51:14Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:57:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:52:30Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T09:56:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:56:14Z",
+      "unit" : "count/min",
+      "value" : 59
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:02:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T09:57:30Z",
+      "unit" : "count/min",
+      "value" : 59
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:01:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:01:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:07:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:02:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:06:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:06:14Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:12:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:07:30Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:11:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:11:14Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:17:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:12:30Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:16:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:16:14Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:22:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:17:30Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:21:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:21:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:27:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:22:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:26:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:26:14Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:32:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:27:30Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:31:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:31:14Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:37:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:32:30Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:36:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:36:14Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:42:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:37:30Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:41:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:41:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:47:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:42:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:46:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:46:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:52:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:47:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:51:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:51:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:57:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:52:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T10:56:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:56:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:02:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T10:57:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:01:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:01:14Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:07:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:02:30Z",
+      "unit" : "count/min",
+      "value" : 52
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:06:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:06:14Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:12:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:07:30Z",
+      "unit" : "count/min",
+      "value" : 53
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:11:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:11:14Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:17:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:12:30Z",
+      "unit" : "count/min",
+      "value" : 55
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:16:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:16:14Z",
+      "unit" : "count/min",
+      "value" : 58
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:22:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:17:30Z",
+      "unit" : "count/min",
+      "value" : 58
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:20:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:20:00Z",
+      "unit" : "count/min",
+      "value" : 57
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:25:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:25:00Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:30:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:30:00Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:38:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:38:59Z",
+      "unit" : "count/min",
+      "value" : 60
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T11:53:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T11:53:00Z",
+      "unit" : "count/min",
+      "value" : 58
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:10:18Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:10:18Z",
+      "unit" : "count/min",
+      "value" : 61
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:10:19Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:10:19Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:10:20Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:10:20Z",
+      "unit" : "count/min",
+      "value" : 69
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:20:15Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:20:15Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:20:16Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:20:16Z",
+      "unit" : "count/min",
+      "value" : 60
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:20:19Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:20:19Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:29:50Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:29:50Z",
+      "unit" : "count/min",
+      "value" : 61
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:29:53Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:29:53Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:29:58Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:29:58Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:59:32Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:59:32Z",
+      "unit" : "count/min",
+      "value" : 61
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T12:59:51Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T12:59:51Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T13:00:31Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T13:00:31Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T13:19:23Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T13:19:23Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T13:19:26Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T13:19:26Z",
+      "unit" : "count/min",
+      "value" : 59
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T13:19:45Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T13:19:45Z",
+      "unit" : "count/min",
+      "value" : 60
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T13:49:18Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T13:49:18Z",
+      "unit" : "count/min",
+      "value" : 64
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T13:49:24Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T13:49:24Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T13:49:35Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T13:49:35Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T13:55:21Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T13:55:21Z",
+      "unit" : "count/min",
+      "value" : 86
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T13:55:45Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T13:55:45Z",
+      "unit" : "count/min",
+      "value" : 75
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T13:55:48Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T13:55:48Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T14:05:44Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T14:05:44Z",
+      "unit" : "count/min",
+      "value" : 73
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T14:05:50Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T14:05:50Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T14:06:03Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T14:06:03Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T14:35:41Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T14:35:41Z",
+      "unit" : "count/min",
+      "value" : 84
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T14:36:09Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T14:36:09Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T14:36:16Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T14:36:16Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T14:45:57Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T14:45:57Z",
+      "unit" : "count/min",
+      "value" : 74
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T14:46:12Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T14:46:12Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T14:46:15Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T14:46:15Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:04:41Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:04:41Z",
+      "unit" : "count/min",
+      "value" : 104
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:04:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:04:59Z",
+      "unit" : "count/min",
+      "value" : 92
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:05:01Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:05:01Z",
+      "unit" : "count/min",
+      "value" : 96
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:14:37Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:14:37Z",
+      "unit" : "count/min",
+      "value" : 91
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:14:48Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:14:48Z",
+      "unit" : "count/min",
+      "value" : 71
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:15:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:15:00Z",
+      "unit" : "count/min",
+      "value" : 88
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:24:26Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:24:26Z",
+      "unit" : "count/min",
+      "value" : 110
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:24:43Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:24:43Z",
+      "unit" : "count/min",
+      "value" : 118
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:25:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:25:59Z",
+      "unit" : "count/min",
+      "value" : 130
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:49:13Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:49:13Z",
+      "unit" : "count/min",
+      "value" : 71
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:49:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:49:14Z",
+      "unit" : "count/min",
+      "value" : 72
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T15:49:16Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T15:49:16Z",
+      "unit" : "count/min",
+      "value" : 76
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:08:51Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:08:51Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:09:03Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:09:03Z",
+      "unit" : "count/min",
+      "value" : 64
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:09:06Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:09:06Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:29:03Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:29:03Z",
+      "unit" : "count/min",
+      "value" : 76
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:29:20Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:29:20Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:29:42Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:29:42Z",
+      "unit" : "count/min",
+      "value" : 92
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:40:04Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:40:04Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:40:05Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:40:05Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:40:22Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:40:22Z",
+      "unit" : "count/min",
+      "value" : 60
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:49:28Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:49:28Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:49:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:49:29Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T16:49:33Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T16:49:33Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:09:35Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:09:35Z",
+      "unit" : "count/min",
+      "value" : 73
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:09:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:09:40Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:09:46Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:09:46Z",
+      "unit" : "count/min",
+      "value" : 71
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:29:12Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:29:12Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:29:18Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:29:18Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:29:39Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:29:39Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:39:12Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:39:12Z",
+      "unit" : "count/min",
+      "value" : 60
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:39:15Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:39:15Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:39:47Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:39:47Z",
+      "unit" : "count/min",
+      "value" : 61
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:49:51Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:49:51Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T17:59:22Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T17:59:22Z",
+      "unit" : "count/min",
+      "value" : 81
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:00:01Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:00:01Z",
+      "unit" : "count/min",
+      "value" : 76
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:00:08Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:00:08Z",
+      "unit" : "count/min",
+      "value" : 78
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:10:05Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:10:05Z",
+      "unit" : "count/min",
+      "value" : 75
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:10:30Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:10:30Z",
+      "unit" : "count/min",
+      "value" : 77
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:10:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:10:40Z",
+      "unit" : "count/min",
+      "value" : 72
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:19:25Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:19:25Z",
+      "unit" : "count/min",
+      "value" : 76
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:19:45Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:19:45Z",
+      "unit" : "count/min",
+      "value" : 79
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:19:54Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:19:54Z",
+      "unit" : "count/min",
+      "value" : 78
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:45:03Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:45:03Z",
+      "unit" : "count/min",
+      "value" : 69
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:45:08Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:45:08Z",
+      "unit" : "count/min",
+      "value" : 73
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:45:36Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:45:36Z",
+      "unit" : "count/min",
+      "value" : 71
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:56:03Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:56:03Z",
+      "unit" : "count/min",
+      "value" : 84
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:56:18Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:56:18Z",
+      "unit" : "count/min",
+      "value" : 86
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T18:56:19Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T18:56:19Z",
+      "unit" : "count/min",
+      "value" : 85
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:06:05Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:06:05Z",
+      "unit" : "count/min",
+      "value" : 64
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:06:11Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:06:11Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:06:23Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:06:23Z",
+      "unit" : "count/min",
+      "value" : 84
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:26:22Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:26:22Z",
+      "unit" : "count/min",
+      "value" : 73
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:27:32Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:27:32Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:27:45Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:27:45Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:36:45Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:36:45Z",
+      "unit" : "count/min",
+      "value" : 69
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:36:47Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:36:47Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:37:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:37:00Z",
+      "unit" : "count/min",
+      "value" : 71
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:46:32Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:46:32Z",
+      "unit" : "count/min",
+      "value" : 69
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:46:35Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:46:35Z",
+      "unit" : "count/min",
+      "value" : 71
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:46:51Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:46:51Z",
+      "unit" : "count/min",
+      "value" : 75
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:56:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:56:59Z",
+      "unit" : "count/min",
+      "value" : 74
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:57:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:57:00Z",
+      "unit" : "count/min",
+      "value" : 77
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T19:57:02Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T19:57:02Z",
+      "unit" : "count/min",
+      "value" : 78
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:07:11Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:07:11Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:07:48Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:07:48Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:07:49Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:07:49Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:20:50Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:20:50Z",
+      "unit" : "count/min",
+      "value" : 71
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:20:56Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:20:56Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:21:53Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:21:53Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:25:24Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:25:24Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:25:36Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:25:36Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:25:43Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:25:43Z",
+      "unit" : "count/min",
+      "value" : 71
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:32:53Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:32:53Z",
+      "unit" : "count/min",
+      "value" : 76
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:33:23Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:33:23Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:33:31Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:33:31Z",
+      "unit" : "count/min",
+      "value" : 73
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:36:53Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:36:53Z",
+      "unit" : "count/min",
+      "value" : 69
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:37:03Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:37:03Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:37:44Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:37:44Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:42:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:42:59Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:43:02Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:43:02Z",
+      "unit" : "count/min",
+      "value" : 64
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:43:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:43:40Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:48:11Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:48:11Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:48:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:48:59Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:49:18Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:49:18Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:52:55Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:52:55Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:53:34Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:53:34Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:53:50Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:53:50Z",
+      "unit" : "count/min",
+      "value" : 81
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:59:21Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:59:21Z",
+      "unit" : "count/min",
+      "value" : 80
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:59:39Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:59:39Z",
+      "unit" : "count/min",
+      "value" : 87
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T20:59:50Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T20:59:50Z",
+      "unit" : "count/min",
+      "value" : 93
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:19:19Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:19:19Z",
+      "unit" : "count/min",
+      "value" : 83
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:19:23Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:19:23Z",
+      "unit" : "count/min",
+      "value" : 73
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:19:43Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:19:43Z",
+      "unit" : "count/min",
+      "value" : 76
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:28:43Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:28:43Z",
+      "unit" : "count/min",
+      "value" : 101
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:28:48Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:28:48Z",
+      "unit" : "count/min",
+      "value" : 93
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:28:50Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:28:50Z",
+      "unit" : "count/min",
+      "value" : 98
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:38:58Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:38:58Z",
+      "unit" : "count/min",
+      "value" : 84
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:39:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:39:00Z",
+      "unit" : "count/min",
+      "value" : 85
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:39:03Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:39:03Z",
+      "unit" : "count/min",
+      "value" : 77
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:48:51Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:48:51Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:48:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:48:59Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:49:50Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:49:50Z",
+      "unit" : "count/min",
+      "value" : 60
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:54:21Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:54:21Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:55:19Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:55:19Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:55:44Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:55:44Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T21:59:42Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T21:59:42Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:00:12Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:00:12Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:01:10Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:01:10Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:05:33Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:05:33Z",
+      "unit" : "count/min",
+      "value" : 72
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:06:03Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:06:03Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:06:12Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:06:12Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:08:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:08:59Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:13:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:13:59Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:18:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:18:59Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:36:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:36:14Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:36:31Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:36:31Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:36:40Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:36:40Z",
+      "unit" : "count/min",
+      "value" : 64
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:41:34Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:41:34Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:41:35Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:41:35Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:41:36Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:41:36Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:48:05Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:48:05Z",
+      "unit" : "count/min",
+      "value" : 71
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:48:52Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:48:52Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:49:02Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:49:02Z",
+      "unit" : "count/min",
+      "value" : 64
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:52:30Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:52:30Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:52:36Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:52:36Z",
+      "unit" : "count/min",
+      "value" : 64
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:52:42Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:52:42Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:54:51Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:54:51Z",
+      "unit" : "count/min",
+      "value" : 73
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:55:24Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:55:24Z",
+      "unit" : "count/min",
+      "value" : 81
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T22:55:28Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T22:55:28Z",
+      "unit" : "count/min",
+      "value" : 84
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:12:52Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:12:52Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:14:13Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:14:13Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:14:23Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:14:23Z",
+      "unit" : "count/min",
+      "value" : 73
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:18:33Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:18:33Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:18:39Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:18:39Z",
+      "unit" : "count/min",
+      "value" : 74
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:19:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:19:29Z",
+      "unit" : "count/min",
+      "value" : 70
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:25:46Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:25:46Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:26:08Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:26:08Z",
+      "unit" : "count/min",
+      "value" : 69
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:26:23Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:26:23Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:29:51Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:29:51Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:30:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:30:00Z",
+      "unit" : "count/min",
+      "value" : 64
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:30:12Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:30:12Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:30:33Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:30:33Z",
+      "unit" : "count/min",
+      "value" : 61
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:47:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:47:00Z",
+      "unit" : "count/min",
+      "value" : 69
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:47:20Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:47:20Z",
+      "unit" : "count/min",
+      "value" : 63
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:48:15Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:48:15Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:48:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:48:29Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:52:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:52:00Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:52:21Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:52:21Z",
+      "unit" : "count/min",
+      "value" : 67
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:53:01Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:53:01Z",
+      "unit" : "count/min",
+      "value" : 69
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:53:46Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:53:46Z",
+      "unit" : "count/min",
+      "value" : 64
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2026-12-31T23:57:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2026-12-31T23:57:00Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:02:00Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:02:00Z",
+      "unit" : "count/min",
+      "value" : 64
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:24:04Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:24:04Z",
+      "unit" : "count/min",
+      "value" : 68
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:24:05Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:24:05Z",
+      "unit" : "count/min",
+      "value" : 75
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:24:12Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:24:12Z",
+      "unit" : "count/min",
+      "value" : 80
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:34:21Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:34:21Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:34:22Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:34:22Z",
+      "unit" : "count/min",
+      "value" : 62
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:34:44Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:34:44Z",
+      "unit" : "count/min",
+      "value" : 66
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:38:44Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:38:44Z",
+      "unit" : "count/min",
+      "value" : 60
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:39:03Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:39:03Z",
+      "unit" : "count/min",
+      "value" : 61
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:39:22Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:39:22Z",
+      "unit" : "count/min",
+      "value" : 65
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:48:36Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:48:36Z",
+      "unit" : "count/min",
+      "value" : 100
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:48:48Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:48:48Z",
+      "unit" : "count/min",
+      "value" : 78
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:48:59Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:48:59Z",
+      "unit" : "count/min",
+      "value" : 88
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:55:25Z",
+      "sourceBundleId" : "com.apple.heartratecoordinatord",
+      "sourceName" : "Bluetooth Device",
+      "startDate" : "2027-01-01T00:50:27Z",
+      "unit" : "count/min",
+      "value" : 132.06468033408512
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:00:30Z",
+      "sourceBundleId" : "com.apple.heartratecoordinatord",
+      "sourceName" : "Bluetooth Device",
+      "startDate" : "2027-01-01T00:55:32Z",
+      "unit" : "count/min",
+      "value" : 153.11109383560114
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:58:46Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:58:46Z",
+      "unit" : "count/min",
+      "value" : 106
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:58:47Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:58:47Z",
+      "unit" : "count/min",
+      "value" : 101
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T00:58:55Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T00:58:55Z",
+      "unit" : "count/min",
+      "value" : 111
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:05:33Z",
+      "sourceBundleId" : "com.apple.heartratecoordinatord",
+      "sourceName" : "Bluetooth Device",
+      "startDate" : "2027-01-01T01:00:33Z",
+      "unit" : "count/min",
+      "value" : 158.78848891512123
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:10:38Z",
+      "sourceBundleId" : "com.apple.heartratecoordinatord",
+      "sourceName" : "Bluetooth Device",
+      "startDate" : "2027-01-01T01:05:42Z",
+      "unit" : "count/min",
+      "value" : 155.36673796123625
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:08:27Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:08:27Z",
+      "unit" : "count/min",
+      "value" : 97
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:08:33Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:08:33Z",
+      "unit" : "count/min",
+      "value" : 100
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:09:09Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:09:09Z",
+      "unit" : "count/min",
+      "value" : 103
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:10:45Z",
+      "sourceBundleId" : "com.apple.heartratecoordinatord",
+      "sourceName" : "Bluetooth Device",
+      "startDate" : "2027-01-01T01:10:45Z",
+      "unit" : "count/min",
+      "value" : 150
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:12:26Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:12:26Z",
+      "unit" : "count/min",
+      "value" : 94
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:12:42Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:12:42Z",
+      "unit" : "count/min",
+      "value" : 102
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:13:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:13:14Z",
+      "unit" : "count/min",
+      "value" : 97
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:17:05Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:17:05Z",
+      "unit" : "count/min",
+      "value" : 96
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:17:43Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:17:43Z",
+      "unit" : "count/min",
+      "value" : 92
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:18:14Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:18:14Z",
+      "unit" : "count/min",
+      "value" : 99
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:22:29Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:22:29Z",
+      "unit" : "count/min",
+      "value" : 86
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:22:50Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:22:50Z",
+      "unit" : "count/min",
+      "value" : 92
+    },
+    {
+      "categoryId" : "heart_rate",
+      "endDate" : "2027-01-01T01:22:57Z",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "startDate" : "2027-01-01T01:22:57Z",
+      "unit" : "count/min",
+      "value" : 89
+    }
+  ],
+  "schema_version" : "1.0"
+}

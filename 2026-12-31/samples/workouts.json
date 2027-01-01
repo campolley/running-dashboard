@@ -1,0 +1,34 @@
+{
+  "category" : "workouts",
+  "samples" : [
+    {
+      "categoryId" : "workouts",
+      "sourceBundleId" : "com.ouraring.oura",
+      "sourceName" : "Oura",
+      "workout" : {
+        "activeEnergyKcal" : 206,
+        "avgHeartRate" : 120.58514674577317,
+        "distanceKm" : 1.57,
+        "distanceMeters" : 1569.841552734375,
+        "durationMinutes" : 20,
+        "durationSeconds" : 1213.4140000343323,
+        "elapsedSeconds" : 1216.1730000972748,
+        "endDate" : "2027-01-01T01:10:44Z",
+        "heartRateMethod" : "samples_in_window",
+        "heartRateSampleCount" : 9,
+        "id" : "4D990FC1-6FD2-4E2E-965B-5384448F4B95",
+        "maxHeartRate" : 158.78848891512123,
+        "movingSeconds" : 1213.4140000343323,
+        "movingTimeMethod" : "workout_events",
+        "route" : [
+
+        ],
+        "sourceBundleId" : "com.ouraring.oura",
+        "sourceName" : "Oura",
+        "startDate" : "2027-01-01T00:50:28Z",
+        "type" : "walking"
+      }
+    }
+  ],
+  "schema_version" : "1.0"
+}
