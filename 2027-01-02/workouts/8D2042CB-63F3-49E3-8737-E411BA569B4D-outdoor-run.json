@@ -1,0 +1,21 @@
+{
+  "active_energy_kcal" : 318,
+  "average_pace_seconds_per_km" : 467.77247,
+  "avg_hr" : 156.725,
+  "distance_km" : 3.85,
+  "distance_meters" : 3848.024658203125,
+  "duration_minutes" : 30,
+  "duration_seconds" : 1800,
+  "elapsed_seconds" : 1800,
+  "end_date" : "2027-01-02T16:33:00Z",
+  "has_route" : true,
+  "heart_rate_method" : "samples_in_window",
+  "heart_rate_sample_count" : 360,
+  "id" : "8D2042CB-63F3-49E3-8737-E411BA569B4D",
+  "max_hr" : 170,
+  "schema_version" : "1.0",
+  "source_bundle_id" : "com.ouraring.oura",
+  "source_name" : "Oura",
+  "start_date" : "2027-01-02T16:03:00Z",
+  "type" : "outdoor_run"
+}

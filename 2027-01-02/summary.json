@@ -1,0 +1,88 @@
+{
+  "app_version" : "1.2.0",
+  "date" : "2027-01-02",
+  "device" : "iPhone",
+  "generated_at" : "2027-01-02T16:36:29Z",
+  "latest_sample_at" : "2027-01-02T16:35:52Z",
+  "metrics" : {
+    "active_energy" : {
+      "total" : 417,
+      "unit" : "kcal"
+    },
+    "distance_walking_running" : {
+      "total" : 4.44,
+      "unit" : "km"
+    },
+    "heart_rate" : {
+      "avg" : 120,
+      "max" : 170,
+      "unit" : "count/min"
+    },
+    "respiratory_rate" : {
+      "sample_count" : 1,
+      "sleep_avg" : 14.4,
+      "unit" : "breaths/min"
+    },
+    "sleep" : {
+      "duration_minutes" : 524,
+      "sleep_end" : "2027-01-02T12:51:59Z",
+      "sleep_start" : "2027-01-02T03:41:59Z",
+      "stage_awake" : 52,
+      "stage_core" : 312,
+      "stage_deep" : 127,
+      "stage_rem" : 85,
+      "unit" : "min"
+    },
+    "steps" : {
+      "total" : 5368,
+      "unit" : "count"
+    },
+    "workouts" : {
+      "count" : 1,
+      "unit" : "workouts"
+    }
+  },
+  "schema_version" : "1.0",
+  "source_totals" : {
+    "active_energy" : {
+      "deduplicated" : false,
+      "sources" : [
+        {
+          "source_bundle_id" : "com.ouraring.oura",
+          "source_name" : "Oura",
+          "total" : 417
+        }
+      ],
+      "unit" : "kcal"
+    }
+  },
+  "state_of_mind" : [
+
+  ],
+  "timezone" : "America/Chicago",
+  "unavailable_categories" : [
+
+  ],
+  "workouts" : [
+    {
+      "active_energy_kcal" : 318,
+      "average_pace_seconds_per_km" : 467.77247,
+      "avg_hr" : 156.725,
+      "distance_km" : 3.85,
+      "distance_meters" : 3848.024658203125,
+      "duration_minutes" : 30,
+      "duration_seconds" : 1800,
+      "elapsed_seconds" : 1800,
+      "end_date" : "2027-01-02T16:33:00Z",
+      "has_route" : true,
+      "heart_rate_method" : "samples_in_window",
+      "heart_rate_sample_count" : 360,
+      "id" : "8D2042CB-63F3-49E3-8737-E411BA569B4D",
+      "max_hr" : 170,
+      "source_bundle_id" : "com.ouraring.oura",
+      "source_name" : "Oura",
+      "start_date" : "2027-01-02T16:03:00Z",
+      "type" : "outdoor_run"
+    }
+  ]
+}
